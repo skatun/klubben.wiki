@@ -1,6 +1,6 @@
 Welcome to the klubben wiki!
 
-#To buy
+# To buy
 
 |Item|Quantity|Link|Total Price|
 |---|---|---|---|
