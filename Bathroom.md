@@ -11,4 +11,5 @@ Different layout possibilities are listed [here](../tree/master/bathroom/sketche
 |Høyde for uttak til badekar|60- 65 cm|
 |Høyde for uttak til servant|55 - 65 cm (servant har normal monteringshøyde ca 85cm)|
 |Høyde for uttak til gulvmontert wc|ca 20 cm|
+|Vegghengt wc/innbyggingssisterne| 100 cm|
 |Høyde for uttak til vaskemaskin|90 - 100 cm|   
