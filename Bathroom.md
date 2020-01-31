@@ -18,6 +18,7 @@ Different layout possibilities are listed [here](../tree/master/bathroom/sketche
 |11|Badekar|16mm|
 
 |ID|Varmt|Dimmensjon|
+|---|---|---|
 |1|Servant bad 1|12mm|
 |2|Servant bad 2|12mm|
 |3|Dusj|12mm|
