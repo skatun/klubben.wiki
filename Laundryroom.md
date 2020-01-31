@@ -1,0 +1,3 @@
+# Laundry room
+
+The big question is where to place stuff...
