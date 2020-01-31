@@ -2,6 +2,21 @@ Here is some information about our bathroom
 
 Different layout possibilities are listed [here](../tree/master/bathroom/sketchesOfLayout/)
 
+## Sanipex Fordeler skap
+|ID|Kaldt|Dimmensjon|
+|---|---|---|
+|1|Servant bad 1|12mm|
+|2|Servant bad 2|12mm|
+|3|Dusj|12mm|
+|4|Dusj vaskerom|12mm|
+|5|Toalett|12mm|
+|6|Servant vaskerom|12mm|
+|7|Vaskemaskim|12mm|
+|8|Sevant Kjøkken|12mm|
+|9|VVB|16mm|
+|10|Utekrane|16mm|
+|11|Badekar|16mm|
+
 ## Heights
 
 |Description|Heights|
