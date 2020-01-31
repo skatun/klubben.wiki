@@ -2,6 +2,10 @@ Here is some information about our bathroom
 
 Different layout possibilities are listed [here](../tree/master/bathroom/sketchesOfLayout/)
 
+However we have chosen to go for this layout
+
+![Layout 1](https://github.com/skatun/klubben/blob/master/bathroom/sketchesOfLayout/layout1.png)
+
 ## Sanipex Fordeler skap
 |ID|Kaldt|Dimmensjon|
 |---|---|---|
