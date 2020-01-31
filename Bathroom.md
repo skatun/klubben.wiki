@@ -17,6 +17,18 @@ Different layout possibilities are listed [here](../tree/master/bathroom/sketche
 |10|Utekrane|16mm|
 |11|Badekar|16mm|
 
+|ID|Varmt|Dimmensjon|
+|1|Servant bad 1|12mm|
+|2|Servant bad 2|12mm|
+|3|Dusj|12mm|
+|4|Dusj vaskerom|12mm|
+|5|Servant vaskerom|12mm|
+|6|Sevant Kjøkken|12mm|
+|7|VVB|16mm|
+|8|Utekrane|16mm|
+|9|Badekar|16mm|
+
+
 ## Heights
 
 |Description|Heights|
