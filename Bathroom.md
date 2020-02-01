@@ -20,6 +20,7 @@ However we have chosen to go for this layout
 |9|VVB|16mm|
 |10|Utekrane|16mm|
 |11|Badekar|16mm|
+|12|Tilførsel|20mm|
 
 |ID|Varmt|Dimmensjon|
 |---|---|---|
@@ -29,10 +30,9 @@ However we have chosen to go for this layout
 |4|Dusj vaskerom|12mm|
 |5|Servant vaskerom|12mm|
 |6|Sevant Kjøkken|12mm|
-|7|VVB|16mm|
-|8|Utekrane|16mm|
-|9|Badekar|16mm|
-
+|7|Utekrane|16mm|
+|8|Badekar|16mm|
+|9|Tilførsel|16mm|
 
 ## Heights
 
