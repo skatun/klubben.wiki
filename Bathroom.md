@@ -34,6 +34,13 @@ However we have chosen to go for this layout
 |8|Badekar|16mm|
 |9|Tilførsel|16mm|
 
+## Bathroom doors
+https://megaflis.no/celeste-nisjedor-krom-65-70-enkel-m-foliert-5mm-glass.html
+https://megaflis.no/celeste-palette-front-dor-m-6mm-foliert-glass-66x195-cm.html
+https://megaflis.no/celeste-sidevegg-40cm-til-mh2-nisjedor-m-5mm-foliert-glass.html
+
+
+
 ## Heights
 
 |Description|Heights|
