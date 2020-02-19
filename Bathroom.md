@@ -5,6 +5,22 @@ Different layout possibilities are listed [here](../tree/master/bathroom/sketche
 However we have chosen to go for this layout
 
 ![Layout 1](https://github.com/skatun/klubben/blob/master/bathroom/sketchesOfLayout/layout1.png)
+------------------------------------------------------------------------------------------
+## Other layouts
+![Layout 2](https://github.com/skatun/klubben/blob/master/bathroom/sketchesOfLayout/layout2.png)
+![Layout 3](https://github.com/skatun/klubben/blob/master/bathroom/sketchesOfLayout/layout3.png)
+![Layout 4](https://github.com/skatun/klubben/blob/master/bathroom/sketchesOfLayout/layout4.png)
+![Layout 5](https://github.com/skatun/klubben/blob/master/bathroom/sketchesOfLayout/layout5.png)
+
+
+## Tile layouts
+![Tiles 1](https://github.com/skatun/klubben/blob/master/bathroom/sketchesOfLayout/tiles1.png)
+![Tiles 2](https://github.com/skatun/klubben/blob/master/bathroom/sketchesOfLayout/tiles2.png)
+![Tiles 3](https://github.com/skatun/klubben/blob/master/bathroom/sketchesOfLayout/tiles3.png)
+![Tiles 4](https://github.com/skatun/klubben/blob/master/bathroom/sketchesOfLayout/tiles4.png)
+![Tiles 5](https://github.com/skatun/klubben/blob/master/bathroom/sketchesOfLayout/tiles5.png)
+![Tiles 6](https://github.com/skatun/klubben/blob/master/bathroom/sketchesOfLayout/tiles6.png)
+![Tiles 7](https://github.com/skatun/klubben/blob/master/bathroom/sketchesOfLayout/tiles7.png)
 
 ## Sanipex Fordeler skap
 |ID|Kaldt|Dimmensjon|
