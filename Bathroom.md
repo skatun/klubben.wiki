@@ -1,6 +1,6 @@
 Here is some information about our bathroom, but to skip the boring part, head straight over to the [photos](https://photos.app.goo.gl/8ELBF22EaeBdATqS7)
 
-Different layout possibilities are listed [here](../tree/master/bathroom/sketchesOfLayout/)
+Different layout possibilities are listed [here](../tree/master/bathroom/sketchesOfLayout/) , this also contains suggestions for tile layout.
 
 However we have chosen to go for this layout
 
