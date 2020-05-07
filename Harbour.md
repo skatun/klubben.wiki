@@ -23,3 +23,7 @@ So we would like to have constantly in our harbour:
 
 we would also like to have some guest space
 # Floating dock
+# Photos
+https://github.com/skatun/klubben/tree/master/Harbour/Photos
+# Ideas
+https://github.com/skatun/klubben/tree/master/Harbour/Sketches
