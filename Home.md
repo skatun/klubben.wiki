@@ -6,3 +6,4 @@ Use the navigation pane on the right or use below links, but first check out the
 # Rooms
 * [Bathroom](bathroom)
 * [Laundry room](laundryroom)
+* [Bedroom](Bedroom)
