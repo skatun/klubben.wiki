@@ -55,6 +55,15 @@ https://megaflis.no/celeste-nisjedor-krom-65-70-enkel-m-foliert-5mm-glass.html
 https://megaflis.no/celeste-palette-front-dor-m-6mm-foliert-glass-66x195-cm.html
 https://megaflis.no/celeste-sidevegg-40cm-til-mh2-nisjedor-m-5mm-foliert-glass.html
 
+In the end we got viking bad liam doors from Bad.no
+
+## Furniture
+We ended up getting the bathroom cabinet from bad.no
+The sink came from rightpricetiles
+Towel hangers from OBI
+
+
+
 
 
 ## Heights
