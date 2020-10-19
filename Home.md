@@ -1,9 +1,17 @@
 # Welcome to the klubben wiki!
 Use the navigation pane on the right or use below links, but first check out the [photos](https://photos.app.goo.gl/RoD2Hc9Tsr947CJd8)
 
-[First floor](https://github.com/skatun/klubben/blob/master/house/newLayout/Klubben-LAYOUT.pdf)
+# Current
+The new layout is [here](https://github.com/skatun/klubben/blob/master/house/newLayout/Klubben-LAYOUT.pdf)
+
+# Old
+And the orignal layout can be found [here](../blob/master/house/Original/GroundFloor.pdf) and some more information about the original house can be found [here](original)
+
+# Planned extension
+[Room sketcher] (https://planner.roomsketcher.com/?ctxt=rs_com&language=no#?pid=6842791)
 
 # Rooms
 * [Bathroom](bathroom)
 * [Laundry room](laundryroom)
 * [Bedroom](Bedroom)
+
