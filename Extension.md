@@ -4,7 +4,7 @@
 * Max BYA is 8%
 
 Black line is terasse, red is extension, the rest is old house and garage
-![Reguleringsplan](../blob/master/Extension/Sketches/Reguleringsplan.png)
+![Reguleringsplan](https://github.com/skatun/klubben/blob/master/Extension/Sketches/Reguleringsplan.png)
 
 This is a temporarily sketch of how it can be done
-![creo](../blob/master/Extension/Sketches/creo.png)
+![creo](https://github.com/skatun/klubben/blob/master/Extension/Sketches/creo.png)
