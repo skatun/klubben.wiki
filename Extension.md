@@ -1,7 +1,7 @@
 # Constraints
 * Limited budget
 * Max height over terain is 7.5m but we can maybe be allowed to do 8.5m
-* Max BYA is 8%
+* Max BYA is 8% i.e 280 sqm
 
 Black line is decking, red is extension, the rest is old house and garage
 
