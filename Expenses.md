@@ -10,7 +10,7 @@
 |AgnarSkatun|[invoice128532.pdf]( ..//tree/master/Expenses/AgnarSkatun/invoice128532.pdf)|910|Tryg sent|FALSE|
 |AgnarSkatun|[invoice128345.pdf]( ..//tree/master/Expenses/AgnarSkatun/invoice128345.pdf)|1197|Tryg sent|FALSE|
 |AgnarSkatun|[invoice127745.pdf]( ..//tree/master/Expenses/AgnarSkatun/invoice127745.pdf)|112|Tryg sent|FALSE|
-|Bir|[bir]( ..//tree/master/Expenses/Bir/bir)|150|Tryg sent|FALSE|
+|Bir|[bir.jpg]( ..//tree/master/Expenses/Bir/bir.jpg)|150|Tryg sent|FALSE|
 |IBjoro|[Faktura-9458.pdf]( ..//tree/master/Expenses/IBjoro/Faktura-9458.pdf)|3533|Tryg sent|FALSE|
 |Brynjulv|[Henger leige]( ..//tree/master/Expenses/Brynjulv/Henger leige)|1500|Vipps|FALSE|
 |ElImportoren|[5989735.pdf]( ..//tree/master/Expenses/ElImportoren/5989735.pdf)|998|Tryg sent|FALSE|
