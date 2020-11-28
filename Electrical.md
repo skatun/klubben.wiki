@@ -1,0 +1,3 @@
+# Fusebox
+https://www.hager.no/e-katalog/energidistribusjon/fordelingssystemer/fordelings-og-maalerskap/univers-golvskap-fp-dybde-205-mm-ip44-kl-ii/fp23sn2/25824.htm
+ 800x205*1950mm er instalsjonsmål...
