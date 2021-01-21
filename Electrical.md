@@ -25,3 +25,5 @@ https://www.hager.no/e-katalog/energidistribusjon/fordelingssystemer/fordelings-
 * wardrobe
 * light next to beam
 * tilførsel
+
+5 20mm hull og 5 16mm hull
