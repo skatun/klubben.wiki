@@ -2,7 +2,10 @@ http://webhotel3.gisline.no/GisLinePlanarkiv/4624/1241201603/Dokumenter/Planomta
 
 Det 8.5m maks mønehøyde
 7.5 standard
-8%BYA = ca 320m^2
+8%BYA = ca 280m^2
+
+
+https://seeiendom.kartverket.no/eiendom/4624/177/105/0/0
 
 30 plasser i båthavnen, 10 parkeringsplasser
 
