@@ -27,3 +27,21 @@ https://www.hager.no/e-katalog/energidistribusjon/fordelingssystemer/fordelings-
 * tilførsel
 
 5 20mm hull og 5 16mm hull
+
+# Small Bedroom
+* Tilførsel (20mm)
+* Stikk(sammen med Big bedroom)(16mm
+* Data(20mm)
+* USB(sammen med big bedroom)(20mm)
+* Echo(20mm)
+* Speaker 1(20mm)
+* Speaker 2(20mm)
+
+# Big Bedroom
+* Tilførsel (20mm)
+* Stikk(sammen med Big bedroom)(16mm
+* Data(20mm)
+* USB(sammen med big bedroom)(20mm)
+* Echo(20mm)
+* Speaker 1(20mm)
+* Speaker 2(20mm)
