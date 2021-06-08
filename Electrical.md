@@ -1,6 +1,22 @@
 # Fusebox
 https://www.hager.no/e-katalog/energidistribusjon/fordelingssystemer/fordelings-og-maalerskap/univers-golvskap-fp-dybde-205-mm-ip44-kl-ii/fp23sn2/25824.htm
  800x205*1950mm er instalsjonsmål...
+# Summary
+
+Speakers/Internet etc:
+20 pieces
+
+Power etc
+12 16mm 
+5 20mm
+
+
+# Wires going east
+* Internet in(20)
+* Wifi (20)
+* Outdoor socket
+* Camera (20mm)
+
 
 # Wires going west
 * Wifi antenna(20)
