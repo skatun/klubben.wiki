@@ -10,6 +10,7 @@ And the orignal layout can be found [here](../blob/master/house/Original/GroundF
 # Planned extension
 Head over [here](extension) for more details
 [Room sketcher](https://planner.roomsketcher.com/?ctxt=rs_com&language=no#?pid=6842791)
+
 It is important that the extension is in respect with current [laws](reguleringsPlan) for the Area.
 
 # Rooms
