@@ -7,7 +7,7 @@ Det 8.5m maks mønehøyde
 7.5 standard
 8%BYA = ca 280m^2
 
-![MøneHøyde](../blob/master/Reguleringsplan/Screenshot_2.png)
+![MøneHøyde](https://github.com/skatun//blob/master/Reguleringsplan/Screenshot_2.png)
 
 # Register
 https://seeiendom.kartverket.no/eiendom/4624/177/105/0/0
