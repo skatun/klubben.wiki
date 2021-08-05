@@ -2,12 +2,30 @@
 * Limited budget
 * Max height over terain is 7.5m but we can maybe be allowed to do 8.5m
 * Max BYA is 8% i.e 280 sqm
+* The main beam should be preservered, otherwise it will be really expensive
+* In old/excisting part the two bedrooms, bathroom and partly the hallway(changes to entrance door area is fine) should not be touched.
+
+## Function
+So currently we only have two bedrooms, so we are missing:
+* master bedroom, with space for at least 5m^3 clothe storage
+* second bathroom
+* new and bigger kitchen
+* washing room 
+* double garage
+* workshop of at least 60sqm
+* an office/ guest bedroom
+* living room
+* tv room 
+* kids playroom
+
+
+# First thoughs on how this can be achieved, not final though
 
 Black line is decking, red is extension, the rest is old house and garage
 
 ![Reguleringsplan](https://github.com/skatun/klubben/blob/master/Extension/Sketches/Reguleringsplan.png)
 
-This is a temporarily sketch of how it can be done
+This is a temporarily sketch of how it can be done, howver any shape within constrain above is fine!
 
 ![creo](https://github.com/skatun/klubben/blob/master/Extension/Sketches/creo.png)
 
