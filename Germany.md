@@ -11,6 +11,8 @@
 * Gresklipper
 * Gress trimmer
 * Sagblad til lister
+* Arlo camera
+* Zwave gateway
 
 
 
