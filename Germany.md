@@ -3,7 +3,7 @@
 * Ryobi fuge pistol
 * Ryobi slissesag med skinne
 * Ryobi muttertrekker
-* Sykkelvogn
+* ~~Sykkelvogn~~
 * Høgtaler
 * Dør håndtak
 * RG epoxy
@@ -12,7 +12,7 @@
 * Gress trimmer
 * Sagblad til lister
 * Arlo camera
-* Zwave gateway
+* curtain
 
 
 
