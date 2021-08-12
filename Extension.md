@@ -29,8 +29,7 @@ Here is link to google maps:
 https://www.google.no/maps/@60.1707759,5.5882891,112m/data=!3m1!1e3
 
 and here is some photos of current house
-https://photos.google.com/share/AF1QipN8D6Hn0s5Y9NALchjLMVG-9CDv6wns9yb411rlfW-tKuzDMECFf0eFkbfsMlgemQ?key=dUhEcnJ0eGRiQ0hCdnZiblZoTENwa09tT21kbnpB
-
+https://photos.app.goo.gl/RoD2Hc9Tsr947CJd8
 
 This is a temporarily sketch of how it can be done, howver any shape within constrain above is fine!
 
