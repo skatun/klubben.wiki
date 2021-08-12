@@ -25,6 +25,10 @@ Black line is decking, red is extension, the rest is old house and garage
 
 ![Reguleringsplan](https://github.com/skatun/klubben/blob/master/Extension/Sketches/Reguleringsplan.png)
 
+Here is link to google maps:
+https://www.google.no/maps/@60.1707759,5.5882891,112m/data=!3m1!1e3
+
+
 This is a temporarily sketch of how it can be done, howver any shape within constrain above is fine!
 
 ![creo](https://github.com/skatun/klubben/blob/master/Extension/Sketches/creo.png)
