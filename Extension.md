@@ -11,9 +11,9 @@ So currently we only have two bedrooms, so we are missing:
 * second bathroom
 * new and bigger kitchen
 * washing room 
-* double garage
-* workshop of at least 60sqm
-* an office/ guest bedroom
+* double garage with a lift. ie 3.5m high
+* workshop of at least 60sqm with tranverse crane
+* an office/ guest bedroom with sleeping sofa
 * living room
 * tv room 
 * kids playroom
