@@ -18,7 +18,7 @@ We already started the landscaping with taking down a lot of bushes and trees. T
 
 A lot of our actiovities takes place on the water and therefore its important that the [harbour](harbour) gets included in the landscaping. 
 
-We do have [kids play house](https://www.jollyroom.no/fritid-hobby/utelek/sklier/1263545-plum-lekestativ-i-tre-med-husker?gclid=CjwKCAjw_L6LBhBbEiwA4c46ul7G6WYTQAO2oqlMPH5odSkrXr7C_xedXCNvb70MeMVlc_tpLKj1QBoC8ssQAvD_BwE)  ( its second hand... but similiar), in addition we would like to get a trampoline in the ground, a pool, a spa , a diving tower shaped as a light house, wakeboard park, a boat house for for kayak and SUP.
+We do have [kids play house](https://www.jollyroom.no/fritid-hobby/utelek/sklier/1263545-plum-lekestativ-i-tre-med-husker?gclid=CjwKCAjw_L6LBhBbEiwA4c46ul7G6WYTQAO2oqlMPH5odSkrXr7C_xedXCNvb70MeMVlc_tpLKj1QBoC8ssQAvD_BwE)  ( its second hand... but similiar), in addition we would like to get a [trampoline](https://l.facebook.com/l.php?u=https%3A%2F%2Feurostringbeds.com%2F%3Ffbclid%3DIwAR3Pw3IaB7G3rSMQoWWS0ci9W1DZRPPvkXYPZRJGo0vl4NzBM6szpDfdsx8&h=AT1xADaV6EZ9ep-EMLUZt_NwcB-0cYSKrJmuBg1ghRsZ9iOYsKTEOTtQ4kJTNiOB0rcukWWPAgdYYo1Tbs-_N3h6wwJ_BNYAqC9a53pqDtdZ2mbQwg3J2QuOtmRTGtH0u10) in the ground, a pool, a spa , a diving tower shaped as a light house, wakeboard park, a boat house for for kayak and SUP.
 
 
 
