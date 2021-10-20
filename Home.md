@@ -8,7 +8,7 @@ The new layout is [here](https://github.com/skatun/klubben/blob/master/house/new
 # Old
 And the orignal layout can be found [here](../blob/master/house/Original/GroundFloor.pdf) and some more information about the original house can be found [here](original)
 
-![Old house](../blob/master/Pics/oldhouse.jpg)
+![Old house](https://github.com/skatun/klubben/blob/master/Pics/oldhouse.jpg)
 
 # Planned extension
 Head over [here](extension) for more details
