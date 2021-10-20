@@ -4,8 +4,11 @@ Use the navigation pane on the right or use below links, but first check out the
 # Current
 The new layout is [here](https://github.com/skatun/klubben/blob/master/house/newLayout/Klubben-LAYOUT.pdf)
 
+
 # Old
 And the orignal layout can be found [here](../blob/master/house/Original/GroundFloor.pdf) and some more information about the original house can be found [here](original)
+
+![Old house](../blob/master/Pics/oldhouse.jpg)
 
 # Planned extension
 Head over [here](extension) for more details
