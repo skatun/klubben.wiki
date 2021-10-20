@@ -13,6 +13,16 @@ Head over [here](extension) for more details
 
 It is important that the extension is in respect with current [laws](reguleringsPlan) for the Area.
 
+# Landscaping
+We already started the landscaping with taking down a lot of bushes and trees. The main goal for the landscaping is to make it joyful place where bothe the kids and us can play, enjoy time with friends and family as well as that its maintaince free. The maintaince should ideally just be high pressure washing the rocks every other year. This is also why we started cleaning of the tricky spots on our rocks with escavator and prepering the lawn for robot mower. The idea is alos that we would be able to grow most of our own food in the future, currently we do grow quite a bit as well as having fruit trees.
+
+A lot of our actiovities takes place on the water and therefore its important that the [harbour](harbour) gets included in the landscaping. 
+
+We do have [kids play house](https://www.jollyroom.no/fritid-hobby/utelek/sklier/1263545-plum-lekestativ-i-tre-med-husker?gclid=CjwKCAjw_L6LBhBbEiwA4c46ul7G6WYTQAO2oqlMPH5odSkrXr7C_xedXCNvb70MeMVlc_tpLKj1QBoC8ssQAvD_BwE)  ( its second hand... but similiar), in addition we would like to get a trampoline in the ground, a pool, a spa , a diving tower shaped as a light house, wakeboard park, a boat house for for kayak and SUP.
+
+
+
+# Activities
 # Rooms
 * [Bathroom](bathroom)
 * [Laundry room](laundryroom)
