@@ -33,3 +33,6 @@ We do have [kids play house](https://www.jollyroom.no/fritid-hobby/utelek/sklier
 * [Laundry room](laundryroom)
 * [Bedroom](Bedroom)
 
+# Ideas
+https://www.youtube.com/watch?v=1PlERvqk9nE
+
