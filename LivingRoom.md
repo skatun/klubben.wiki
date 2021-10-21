@@ -1,0 +1,1 @@
+The plan is to get a new floor in the living room, however todo this we need new windows, remove the old chiney and make stairs. So its a rather big project in the end.
