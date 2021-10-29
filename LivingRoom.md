@@ -10,15 +10,15 @@ The dimmension of the stairs is:
 * lengde <3000mm
 
 There are several companies on the market delivering stairs:
-* https://trappekompaniet.no/trapper/
+## [Trappekompaniet] (https://trappekompaniet.no/trapper/)
 > https://trappekompaniet.no/trapper/innvendige/tyra/tyra-gs/
 > https://trappekompaniet.no/trapper/innvendige/emilie/
 > https://trappekompaniet.no/trapper/innvendige/isabella/isabella-gb/
 
-* Stryntrappa
+## [Stryntrappa](https://www.stryntrappa.no)
 > https://www.stryntrappa.no/trapper/foss
 
-* Escalia
+## [Escalia](https://www.escalia.no)
 > https://www.escalia.no/trapper/vigo
 > https://www.escalia.no/trapper/tokyo
 > https://www.escalia.no/trapper/osaka
