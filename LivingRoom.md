@@ -12,7 +12,9 @@ The dimmension of the stairs is:
 There are several companies on the market delivering stairs:
 ## [Trappekompaniet](https://trappekompaniet.no/trapper/)
 > https://trappekompaniet.no/trapper/innvendige/tyra/tyra-gs/
+
 > https://trappekompaniet.no/trapper/innvendige/emilie/
+
 > https://trappekompaniet.no/trapper/innvendige/isabella/isabella-gb/
 
 ## [Stryntrappa](https://www.stryntrappa.no)
@@ -20,7 +22,9 @@ There are several companies on the market delivering stairs:
 
 ## [Escalia](https://www.escalia.no)
 > https://www.escalia.no/trapper/vigo
+
 > https://www.escalia.no/trapper/tokyo
+
 > https://www.escalia.no/trapper/osaka
 
 
