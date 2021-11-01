@@ -41,4 +41,4 @@ The layout is a function of needs, in the extension we would like to have tv are
 
 ## Inspiration
 
-![Mystic](https://github.com/skatun/klubben/blob/master/Extension/Inspiration/mystic.png)
+![Mystic](https://github.com/skatun/klubben/blob/master/Extension/Inspiration/Mystic.jpg)
