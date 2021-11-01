@@ -3,7 +3,7 @@
 * Max height over terain is 7.5m but we can maybe be allowed to do 8.5m
 * Max BYA is 8% i.e 280 sqm
 * The main beam should be preservered, otherwise it will be really expensive
-* In old/excisting part the two bedrooms, bathroom and partly the hallway(changes to entrance door area is fine) should not be touched.
+* In old/excisting part the two bedrooms, bathroom and partly the hallway(changes to entrance door area is fine) should not be touched. Livingroom the floor should not be touched, as well as east wall. Rest can be touched in any way.
 
 ## Function
 So currently we only have two bedrooms, so we are missing:
@@ -38,3 +38,7 @@ This is a temporarily sketch of how it can be done, howver any shape within cons
 The layout is a function of needs, in the extension we would like to have tv area, living room, kitchen and a second bathroom. Upstairs in the old part will be office and master bedroom, while in the old part will be the two bedrooms, gym, bathroom and laundry room. In the first floor of the extension will be the garage, storage and hobby room. On the property we will have boathouse and storage for garden tools.
 
 ![layout](https://github.com/skatun/klubben/blob/master/Extension/Sketches/roomsketcher.png)
+
+## Inspiration
+
+![Mystic](https://github.com/skatun/klubben/blob/master/Extension/Inspiration/mystic.png)
