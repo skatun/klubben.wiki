@@ -1,5 +1,5 @@
 # Introduction
-The plan is to get a new floor in the living room, however todo this we need new windows, remove the old chimney and make stairs. So its a rather big project in the end.
+The plan is to get a new floor in the living room, however todo this we need new windows, remove the old chimney and make stairs. So its a rather big project in the end. The plan is to lay the floor from east to west, this means that its only the windows that will go all the way down to the floor on east and west that needs to be installed before the floor can be put in. We dont really have a nice view on west in the old livingroom, and this is also where kitchen is located, so here we do not need windows all the way down to the floor, so this and the south wall can be left untouched for now. Windows has a leadtime of 8-12 weeks so thats why its urgent to decide on the East fasade. If we do not go for the option of a floating stairs, but having a wall supporting both the chimney and stairs then this wall needs to be put up beforewe can put in the new floor.
 
 # Stairs
 When it come to the stairs its a bit tricky. Orginally we wanted to have floating stairs, however with a hanging chimney and needed support for this it becomes a bit tricky. Also the floating stairs seems to come with an extremly high price tag.
@@ -27,6 +27,7 @@ There are several companies on the market delivering stairs:
 
 > https://www.escalia.no/trapper/osaka
 
-
+# Fireplace
+The current fireplace takes up a lot of space both physical and visual in the living room. The Chimney is leca chimney and its not ventilated, so a new modern ventilated steel pipe has been ordered as well as a hanging chimney. However the new chimeny needs support in the floor to carry the whole weight of the new fireplace.
 
 
