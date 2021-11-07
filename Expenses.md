@@ -1,3 +1,15 @@
+# Black friday
+land mower
+gardena
+netatmo
+ryobi batteri
+ryobi slissesag
+fryseskap
+vaskemaskin
+våtstøvsuger
+kompressor
+plamer
+
 # Here is the list of expenses
 
 |Store|Filename|Price|Status|Paid out|
