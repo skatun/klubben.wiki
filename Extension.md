@@ -42,3 +42,7 @@ The layout is a function of needs, in the extension we would like to have tv are
 ## Inspiration
 
 ![Mystic](https://github.com/skatun/klubben/blob/master/Extension/Inspiration/Mystic.jpg)
+
+## Technical'
+We will have this roof, can be combined with gras or similiar steel roof or slate.
+https://roofit.solar/services/projects-installation/
