@@ -61,3 +61,38 @@ Power etc
 * Echo(20mm)
 * Speaker 1(20mm)
 * Speaker 2(20mm)
+
+# Wires going south
+* Green house power
+* Green house ethernet 
+* Outdoor lights
+* Outdoor sockets
+
+# Wires Kitchen
+* Supply outlets
+* Ceiling lights
+* Ceiling kitchen table light
+* Oven
+* Oven top
+* LED light inside cabinets
+
+# Wire entertainement
+* HDMI(25mm)
+* Speaker left
+* Speaker Right
+* Speaker Central
+* Base
+* Rear Left speaker
+* Rear Right Speaker
+
+# Wires Living room
+* Ceiling light
+* Ceiling Downlights 
+* HVAC
+* Outlets
+* Winches in ceiling
+* Roller curtains
+
+
+
+
