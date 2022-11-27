@@ -1,10 +1,23 @@
 # Wish list to get
-gardena
-ryobi batteri
-ryobi slissesag
-fryseskap
-våtstøvsuger
+* gardena
+* ryobi batteri
+* ryobi slissesag
+* fryseskap
+* våtstøvsuger
 
+# Overview
+
+
+|Description|NOK|
+|Bad|329513.73|
+|Byggmateriell|155352.96|
+|Elektro|507400|
+|Vindu|123111|
+|Ute|192193.5|
+|Garasje|42317.3|
+|Fast monterte møbler|25000|
+|Peis|95900|
+|Ventilasjon|73233.7|
 
 # Here is the list of expenses
 
