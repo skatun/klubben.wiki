@@ -9,6 +9,7 @@
 
 
 |Description|NOK|
+|---|---|
 |Bad|329513.73|
 |Byggmateriell|155352.96|
 |Elektro|507400|
