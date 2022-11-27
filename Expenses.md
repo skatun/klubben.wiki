@@ -7,7 +7,8 @@
 
 # Overview
 
-
+![](https://github.com/skatun/klubben/blob/master/Expenses/Data/expenses.png)
+![](https://github.com/skatun/klubben/blob/master/Expenses/Data/workhours.png)
 |Description|NOK|
 |---|---|
 |Bad|329513.73|
