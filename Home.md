@@ -5,7 +5,7 @@ Use the navigation pane on the right or use below links, but first check out the
 The new layout is [here - slightly outdated](https://github.com/skatun/klubben/blob/master/house/newLayout/Klubben-LAYOUT.pdf) 
 ![](https://github.com/skatun/klubben/blob/master/house/newLayout/newLayout.png)
 
-* Areal
+* Areal Hus
 
 |Etasje|Totalt|P-ROM|S-ROM|Primærareal (P-ROM)|Sekundærareal (S-ROM)|
 |---|---|---|---|---|---|
@@ -13,7 +13,12 @@ The new layout is [here - slightly outdated](https://github.com/skatun/klubben/b
 |Etasje|90|89|1|Bad,Stue/kjøkken,Soverom,Soverom2,Gang,Vaskerom|Kott|
 |sum|122|121|1|||
 
+* Areal Garasje
 
+|Etasje|Totalt|P-ROM|S-ROM|Primærareal (P-ROM)|Sekundærareal (S-ROM)|
+|---|---|---|---|---|---|
+|Garasje|26|26|0|Garasje||
+|sum|26|26|0|||
 
 # Old
 And the orignal layout can be found [here](../blob/master/house/Original/GroundFloor.pdf) and some more information about the original house can be found [here](original)
