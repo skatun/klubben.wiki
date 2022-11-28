@@ -20,6 +20,9 @@ The new layout is [here - slightly outdated](https://github.com/skatun/klubben/b
 |Garasje|26|26|0|Garasje||
 |sum|26|26|0|||
 
+* Coastal areas
+We have approcimately 120m with shoreline, and 50 squaremeter pier, 12 squeremeeter floating dock and 6 squaremeter fishing dock
+
 # Old
 And the orignal layout can be found [here](../blob/master/house/Original/GroundFloor.pdf) and some more information about the original house can be found [here](original)
 
