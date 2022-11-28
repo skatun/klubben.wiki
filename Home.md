@@ -6,7 +6,8 @@ The new layout is [here - slightly outdated](https://github.com/skatun/klubben/b
 ![](https://github.com/skatun/klubben/blob/master/house/newLayout/newLayout.png)
 
 * Areal
-|Etasje|Totalt|P-ROM|S-ROM|Primærareal|(P-ROM)|Sekundærareal|(S-ROM)|
+
+|Etasje|P-ROM|S-ROM|Primærareal (P-ROM)|Sekundærareal (S-ROM)|
 |---|---|---|---|---|---|
 |Loft|32|32|0|Kontor||
 |Etasje|90|89|1|Bad,Stue/kjøkken,Soverom,Soverom2,Gang,Vaskerom|Kott|
