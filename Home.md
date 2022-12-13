@@ -32,7 +32,7 @@ And the orignal layout can be found [here](../blob/master/house/Original/GroundF
 So far we have renovated 2 * [Bedroom](Bedroom) , [Bathroom](bathroom), [washing room](laundryroom) and partly the living room. A new hanging chimney is the highlight as well as the balanced HVAC and completly new electrical with the latest in smart home technology with voice assistant. In total this have put us back 1.5 million NOK, for those of interest head over [here](expenses) for the expenses.
 
 # Energy Savings
-We have a green mindset and will do our best to make our house as climate friendly as possible. 
+We have a green mindset and will do our best to make our house as climate friendly as possible.  Head over to [Energy-savings](here) to read more about our energy efforts
 
 # Planned extension
 Head over [here](extension) for more details
