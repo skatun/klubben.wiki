@@ -41,9 +41,9 @@ Head over [here](extension) for more details
 
 It is important that the extension is in respect with current [laws](reguleringsPlan) for the Area.
 
-![creo](https://github.com/skatun/klubben/blob/master/Extension/Sketches/latest1.png)
-![creo](https://github.com/skatun/klubben/blob/master/Extension/Sketches/latest2.png)
-![creo](https://github.com/skatun/klubben/blob/master/Extension/Sketches/latest3.png)
+![creo](https://github.com/skatun/klubben/blob/master/Extension/Sketches/layout.png)
+![creo](https://github.com/skatun/klubben/blob/master/Extension/Sketches/layout2.png)
+![creo](https://github.com/skatun/klubben/blob/master/Extension/Sketches/layout3.png)
 
 # Landscaping
 Head over [here](landscaping) for more details
