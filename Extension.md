@@ -22,7 +22,7 @@ So currently we only have two bedrooms, so we are missing:
 
 # 3D models
 
-So we have made quite some iterations of 3D models of the extension,they can all be viewed online by clicking the links in the tables below
+So we have made quite some iterations of 3D models of the extension,they can all be viewed online by clicking the links in the tables below. The first in the list is the latest version i.e the newest date
 
 |Date|Comment|
 |---|---|
@@ -41,6 +41,18 @@ So we have made quite some iterations of 3D models of the extension,they can all
 |[2022_02_02](https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_02_02.3ds)||
 |[2022_01_15](https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_01_15.3ds)||
 |[2022_01_09](https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_01_09.3ds)||
+
+# 2D drawings
+Some 2D drawings have been extracted from the model however they are not always up to date with the 3D model
+
+
+
+# Sketches 
+Here are some screenshots from 3d model above, however its recommended to look at the 3D model because that is always up to date.
+
+![creo](https://github.com/skatun/klubben/blob/master/Extension/Sketches/layout.png)
+![creo](https://github.com/skatun/klubben/blob/master/Extension/Sketches/layout2.png)
+![creo](https://github.com/skatun/klubben/blob/master/Extension/Sketches/layout3.png)
 
 # First thoughs on how this can be achieved, not final though
 
