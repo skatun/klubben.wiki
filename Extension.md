@@ -18,6 +18,27 @@ So currently we only have two bedrooms, so we are missing:
 * tv room 
 * kids playroom
 
+# 3D models
+
+So we have made quite some iterations of 3D models of the extension,they can all be viewed online by clicking the links in the tables below
+
+|Date|Link|Comment|
+|---|---|---|
+|2023_01_29|https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2023_01_29.3ds||
+|2023_01_15|https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2023_01_15.3ds||
+|2022_11_08|https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_11_08.3ds||
+|2022_10_23|https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_10_23.3ds||
+|2022_09_29|https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_09_29.3ds||
+|2022_09_24|https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_09_24.3ds||
+|2022_08_02|https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_08_02.3ds||
+|2022_05_30|https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_05_30.3ds||
+|2022_05_18|https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_05_18.3ds||
+|2022_02_12|https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_02_12.3ds||
+|2022_02_10|https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_02_10.3ds||
+|2022_02_02|https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_02_02.3ds||
+|2022_01_15|https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_01_15.3ds||
+|2022_01_09|https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_01_09.3ds||
+
 
 # First thoughs on how this can be achieved, not final though
 
@@ -31,13 +52,6 @@ https://www.google.no/maps/@60.1707759,5.5882891,112m/data=!3m1!1e3
 and here is some photos of current house
 https://photos.app.goo.gl/RoD2Hc9Tsr947CJd8
 
-This is a temporarily sketch of how it can be done, howver any shape within constrain above is fine!
-
-![creo](https://github.com/skatun/klubben/blob/master/Extension/Sketches/creo.png)
-
-The layout is a function of needs, in the extension we would like to have tv area, living room, kitchen and a second bathroom. Upstairs in the old part will be office and master bedroom, while in the old part will be the two bedrooms, gym, bathroom and laundry room. In the first floor of the extension will be the garage, storage and hobby room. On the property we will have boathouse and storage for garden tools.
-
-![layout](https://github.com/skatun/klubben/blob/master/Extension/Sketches/roomsketcher.png)
 
 ## Inspiration
 
