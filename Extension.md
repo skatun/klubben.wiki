@@ -11,10 +11,12 @@ So currently we only have two bedrooms, so we are missing:
 * second bathroom
 * new and bigger kitchen
 * washing room 
-* double garage with a lift. ie 3.5m high
-* workshop of at least 60sqm with tranverse crane
-* an office/ guest bedroom with sleeping sofa
-* living room
+* double garage with scissor lift
+* workshop of at least 60sqm
+* two offices/ guest bedroom with sleeping sofa
+* living room with views towards west
+* storage
+* guest toilet
 * tv room 
 * kids playroom
 
@@ -57,6 +59,6 @@ https://photos.app.goo.gl/RoD2Hc9Tsr947CJd8
 
 ![Mystic](https://github.com/skatun/klubben/blob/master/Extension/Inspiration/Mystic.jpg)
 
-## Technical'
+## Technical
 We will have this roof, can be combined with gras or similiar steel roof or slate.
 https://roofit.solar/services/projects-installation/
