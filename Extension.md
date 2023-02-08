@@ -45,7 +45,10 @@ So we have made quite some iterations of 3D models of the extension,they can all
 # 2D drawings
 Some 2D drawings have been extracted from the model however they are not always up to date with the 3D model
 
-
+|Date|Elevations|	
+|---|---|	
+|2023_02_07	|[X](https://github.com/skatun/klubben/blob/master/Extension/2Dfiles/Elevations_2023_02_07.pdf)|
+|2023_02_01	|[X](https://github.com/skatun/klubben/blob/master/Extension/2Dfiles/X_2023_02_01.pdf)|
 
 # Sketches 
 Here are some screenshots from 3d model above, however its recommended to look at the 3D model because that is always up to date.
