@@ -48,7 +48,7 @@ Some 2D drawings have been extracted from the model however they are not always 
 |Date|	Elevations|	HousePlansFurniture|	HousePlans|	Windows|
 |---|	---|	---|	---|	---|
 |2023_02_07	|[X](https://github.com/skatun/klubben/blob/master/Extension/2Dfiles/Elevations_2023_02_07.pdf)|	[X](https://github.com/skatun/klubben/blob/master/Extension/2Dfiles/HousePlansFurniture_2023_02_07.pdf)|	[X](https://github.com/skatun/klubben/blob/master/Extension/2Dfiles/HousePlans_2023_02_07.pdf)|	[X](https://github.com/skatun/klubben/blob/master/Extension/2Dfiles/Windows_2023_02_07.pdf)|
-|2023_02_01	|[X](https://github.com/skatun/klubben/blob/master/Extension/2Dfiles/X_2023_02_01.pdf)|	[X](https://github.com/skatun/klubben/blob/master/Extension/2Dfiles/X_2023_02_01.pdf)|	|	|
+|2023_02_01	|[X](https://github.com/skatun/klubben/blob/master/Extension/2Dfiles/Elevations_2023_02_01.pdf)|	[X](https://github.com/skatun/klubben/blob/master/Extension/2Dfiles/HousePlansFurniture_2023_02_01.pdf)|	|	|
 
 
 # Sketches 
