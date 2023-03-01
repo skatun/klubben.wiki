@@ -2,6 +2,8 @@
 Use the navigation pane on the right or use below links, but first check out the selected [photos](https://photos.app.goo.gl/VkVKxoEwwpiGx8wk6) over at google photos or all the [photos](https://photos.app.goo.gl/RoD2Hc9Tsr947CJd8)
 
 # Current
+
+![New house](https://github.com/skatun/klubben/blob/master/Pics/main.jpg)
 The new layout is [here - slightly outdated](https://github.com/skatun/klubben/blob/master/house/newLayout/Klubben-LAYOUT.pdf) 
 
 ![](https://github.com/skatun/klubben/blob/master/house/newLayout/newLayout.png)
