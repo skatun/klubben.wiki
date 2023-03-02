@@ -8,6 +8,10 @@ Det 8.5m maks mønehøyde
 7.5 standard
 8%BYA = ca 280m^2
 
+## BYA
+https://dibk.no/regelverk/byggteknisk-forskrift-tek17/5/5-2
+
+## Gesimshøyde
 ![MøneHøyde](https://github.com/skatun/klubben/blob/master/Reguleringsplan/Screenshot_2.png)
 
 # Register
