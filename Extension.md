@@ -27,7 +27,7 @@ So currently we only have two bedrooms, so we are missing:
 |[1 Floor](https://github.com/skatun/klubben/blob/master/Extension/Approval/A20-01%20Plan%201.%20Etasje.pdf)|
 |[2 Floor](https://github.com/skatun/klubben/blob/master/Extension/Approval/A20-02%20Plan%202.%20Etasje.pdf)|
 |[Section](https://github.com/skatun/klubben/blob/master/Extension/Approval/A30%20Snitt.pdf)|
-|[Fasade]()|
+|[Fasade](https://github.com/skatun/klubben/blob/master/Extension/Approval/A40%20Fasader.pdf)|
 
 # 3D models
 
