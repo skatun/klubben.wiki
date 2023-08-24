@@ -61,6 +61,7 @@ We do have [kids play house](https://www.jollyroom.no/fritid-hobby/utelek/sklier
 * [Bathroom](bathroom)
 * [Laundry room](laundryroom)
 * [Bedroom](Bedroom)
+* [LivingRoom](Living Room)
 
 # Ideas
 https://www.youtube.com/watch?v=1PlERvqk9nE
