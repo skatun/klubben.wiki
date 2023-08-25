@@ -37,7 +37,7 @@ For reference, the original layout can be found [here](../blob/master/house/Orig
 
 ## Renovation
 
-Our renovation efforts have focused on 2 bedrooms, a [bathroom](bathroom), [laundry room](laundryroom), and partially the [living room](LivingRoom). The standout features include a new suspended chimney, a well-balanced HVAC system, and a comprehensive electrical upgrade featuring cutting-edge smart home technology with voice assistant integration. The total cost of these renovations amounts to 1.5 million NOK. If you're interested in the details, you can explore the [expenses](expenses) breakdown.
+Our renovation efforts have focused on 2 [bedrooms](bedrooms), a [bathroom](bathroom), [laundry room](laundryroom), and partially the [livingroom](LivingRoom). The standout features include a new suspended chimney, a well-balanced HVAC system, and a comprehensive electrical upgrade featuring cutting-edge smart home technology with voice assistant integration. The total cost of these renovations amounts to 1.5 million NOK. If you're interested in the details, you can explore the [expenses](expenses) breakdown.
 
 ## Energy Savings
 
