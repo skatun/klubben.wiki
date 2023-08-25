@@ -1,68 +1,72 @@
-# Welcome to the klubben wiki!
-Use the navigation pane on the right or use below links, but first check out the selected [photos](https://photos.app.goo.gl/VkVKxoEwwpiGx8wk6) over at google photos or all the [photos](https://photos.app.goo.gl/RoD2Hc9Tsr947CJd8)
+# Welcome to the Klubben Wiki!
 
-# Current
+Navigate using the right-side navigation pane or use the links provided below. Before you proceed, take a look at our carefully selected [photos](https://photos.app.goo.gl/VkVKxoEwwpiGx8wk6) on Google Photos, or browse through all the [photos](https://photos.app.goo.gl/RoD2Hc9Tsr947CJd8).
 
-![New house](https://github.com/skatun/klubben/blob/master/Pics/main.jpg)
-The new layout is [here - slightly outdated](https://github.com/skatun/klubben/blob/master/house/newLayout/Klubben-LAYOUT.pdf) 
+## Current
 
-![](https://github.com/skatun/klubben/blob/master/house/newLayout/newLayout.png)
+![New House](https://github.com/skatun/klubben/blob/master/Pics/main.jpg)
 
-* Areal Hus
+We've introduced a new layout, although it might be slightly outdated. You can find the layout [here](https://github.com/skatun/klubben/blob/master/house/newLayout/Klubben-LAYOUT.pdf).
 
-|Etasje|Totalt|P-ROM|S-ROM|Primærareal (P-ROM)|Sekundærareal (S-ROM)|
+![New Layout](https://github.com/skatun/klubben/blob/master/house/newLayout/newLayout.png)
+
+- **House Area**
+
+|Floor|Total|Living Area|Storage Area|Primary Area|Secondary Area|
 |---|---|---|---|---|---|
-|Loft|32|32|0|Kontor||
-|Etasje|90|89|1|Bad,Stue/kjøkken,Soverom,Soverom2,Gang,Vaskerom|Kott|
-|sum|122|121|1|||
+|Attic|32|32|0|Office||
+|Floor|90|89|1|Bathroom, Living/Kitchen, Bedroom 1, Bedroom 2, Hallway, Laundry Room|Storage Room|
+|Total|122|121|1|||
 
-* Areal Garasje
+- **Garage Area**
 
-|Etasje|Totalt|P-ROM|S-ROM|Primærareal (P-ROM)|Sekundærareal (S-ROM)|
+|Floor|Total|Living Area|Storage Area|Primary Area|Secondary Area|
 |---|---|---|---|---|---|
-|Garasje|26|26|0|Garasje||
-|sum|26|26|0|||
+|Garage|26|26|0|Garage||
+|Total|26|26|0|||
 
-* Coastal areas
-We have approcimately 120m with shoreline, and 50 squaremeter pier, 12 squeremeeter floating dock and 6 squaremeter fishing dock
+- **Coastal Areas**
 
-# Old
-And the orignal layout can be found [here](../blob/master/house/Original/GroundFloor.pdf) and some more information about the original house can be found [here](original)
+We are fortunate to have approximately 120 meters of shoreline, a 50-square-meter pier, a 12-square-meter floating dock, and a 6-square-meter fishing dock.
 
-![Old house](https://github.com/skatun/klubben/blob/master/Pics/oldhouse.jpg)
+## Old
 
-# Renovation
-So far we have renovated 2 * [Bedroom](Bedroom) , [Bathroom](bathroom), [washing room](laundryroom) and partly the living room. A new hanging chimney is the highlight as well as the balanced HVAC and completly new electrical with the latest in smart home technology with voice assistant. In total this have put us back 1.5 million NOK, for those of interest head over [here](expenses) for the expenses.
+For reference, the original layout can be found [here](../blob/master/house/Original/GroundFloor.pdf), and you can find more information about the original house [here](original).
 
-# Energy Savings
-We have a green mindset and will do our best to make our house as climate friendly as possible.  Head over to [here](Energy-savings) to read more about our energy efforts
+![Old House](https://github.com/skatun/klubben/blob/master/Pics/oldhouse.jpg)
 
-# Planned extension
-Head over [here](extension) for more details
+## Renovation
 
-It is important that the extension is in respect with current [laws](reguleringsPlan) for the Area.
+Our renovation efforts have focused on 2 bedrooms, a [bathroom](bathroom), [laundry room](laundryroom), and partially the [living room](LivingRoom). The standout features include a new suspended chimney, a well-balanced HVAC system, and a comprehensive electrical upgrade featuring cutting-edge smart home technology with voice assistant integration. The total cost of these renovations amounts to 1.5 million NOK. If you're interested in the details, you can explore the [expenses](expenses) breakdown.
 
-![creo](https://github.com/skatun/klubben/blob/master/Extension/Sketches/layout.png)
-![creo](https://github.com/skatun/klubben/blob/master/Extension/Sketches/layout2.png)
-![creo](https://github.com/skatun/klubben/blob/master/Extension/Sketches/layout3.png)
+## Energy Savings
 
-# Landscaping
-Head over [here](landscaping) for more details
-We already started the landscaping with taking down a lot of bushes and trees. The main goal for the landscaping is to make it joyful place where bothe the kids and us can play, enjoy time with friends and family as well as that its maintaince free. The maintaince should ideally just be high pressure washing the rocks every other year. This is also why we started cleaning of the tricky spots on our rocks with escavator and prepering the lawn for robot mower. The idea is  that we would be able to grow most of our own food in the future, currently we do grow quite a bit as well as having fruit trees. This means we need to set aside some space for the vegie garden as well as a green house.
+At Klubben, we prioritize environmentally friendly practices and are dedicated to making our house as energy-efficient as possible. For more insights into our energy-saving endeavors, check out our [Energy Savings](Energy-savings) page.
 
-A lot of our actiovities takes place on the water and therefore its important that the [harbour](harbour) gets included in the landscaping. 
+## Planned Extension
 
-We do have [kids play house](https://www.jollyroom.no/fritid-hobby/utelek/sklier/1263545-plum-lekestativ-i-tre-med-husker?gclid=CjwKCAjw_L6LBhBbEiwA4c46ul7G6WYTQAO2oqlMPH5odSkrXr7C_xedXCNvb70MeMVlc_tpLKj1QBoC8ssQAvD_BwE)  ( its second hand... but similiar), in addition we would like to get a [trampoline](https://l.facebook.com/l.php?u=https%3A%2F%2Feurostringbeds.com%2F%3Ffbclid%3DIwAR3Pw3IaB7G3rSMQoWWS0ci9W1DZRPPvkXYPZRJGo0vl4NzBM6szpDfdsx8&h=AT1xADaV6EZ9ep-EMLUZt_NwcB-0cYSKrJmuBg1ghRsZ9iOYsKTEOTtQ4kJTNiOB0rcukWWPAgdYYo1Tbs-_N3h6wwJ_BNYAqC9a53pqDtdZ2mbQwg3J2QuOtmRTGtH0u10) in the ground, a pool, a spa , a diving tower shaped as a light house, wakeboard park, a boat house for for kayak and SUP and a spot to play football. 
+Visit our [extension](extension) page for detailed plans and information. It's crucial that the extension complies with the current [regulations](reguleringsPlan) for the area.
 
-![landscaping](https://github.com/skatun/klubben/blob/master/Pics/landscape.png)
+![Extension Sketches](https://github.com/skatun/klubben/blob/master/Extension/Sketches/layout.png)
+![Extension Sketches](https://github.com/skatun/klubben/blob/master/Extension/Sketches/layout2.png)
+![Extension Sketches](https://github.com/skatun/klubben/blob/master/Extension/Sketches/layout3.png)
 
-# Activities
-# Rooms
-* [Bathroom](bathroom)
-* [Laundry room](laundryroom)
-* [Bedroom](Bedroom)
-* [LivingRoom](LivingRoom)
+## Landscaping
 
-# Ideas
-https://www.youtube.com/watch?v=1PlERvqk9nE
+Explore our [landscaping](landscaping) details. Our landscaping journey has already begun with the removal of bushes and trees. Our main objective is to create a joyful space for both children and adults, where we can spend quality time with friends and family. We're aiming for low-maintenance upkeep, with occasional high-pressure washing of the rocks every other year. We're even prepping the lawn for a robot mower, and our vision includes a vegetable garden and a greenhouse. Since water activities are central to us, we're incorporating the [harbour](harbour) into the landscaping.
+
+We've also planned for recreational features like a [kids playhouse](https://www.jollyroom.no/fritid-hobby/utelek/sklier/1263545-plum-lekestativ-i-tre-med-husker?gclid=CjwKCAjw_L6LBhBbEiwA4c46ul7G6WYTQAO2oqlMPH5odSkrXr7C_xedXCNvb70MeMVlc_tpLKj1QBoC8ssQAvD_BwE) (second-hand, but similar), an in-ground [trampoline](https://l.facebook.com/l.php?u=https%3A%2F%2Feurostringbeds.com%2F%3Ffbclid%3DIwAR3Pw3IaB7G3rSMQoWWS0ci9W1DZRPPvkXYPZRJGo0vl4NzBM6szpDfdsx8&h=AT1xADaV6EZ9ep-EMLUZt_NwcB-0cYSKrJmuBg1ghRsZ9iOYsKTEOTtQ4kJTNiOB0rcukWWPAgdYYo1Tbs-_N3h6wwJ_BNYAqC9a53pqDtdZ2mbQwg3J2QuOtmRTGtH0u10), a pool, a spa, a lighthouse-shaped diving tower, a wakeboard park, a boat house for kayaks and SUPs, and a football playing area.
+
+![Landscaping](https://github.com/skatun/klubben/blob/master/Pics/landscape.png)
+
+## Activities & Rooms
+
+- [Bathroom](bathroom)
+- [Laundry Room](laundryroom)
+- [Bedroom](Bedroom)
+- [Living Room](LivingRoom)
+
+## Ideas
+
+Check out this inspiring [video](https://www.youtube.com/watch?v=1PlERvqk9nE) for some creative ideas!
 
