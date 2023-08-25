@@ -50,7 +50,7 @@ Visit our [extension](extension) page for detailed plans and information. It's c
 ![Extension Sketches](https://github.com/skatun/klubben/blob/master/Extension/Sketches/layout.png)
 ![Extension Sketches](https://github.com/skatun/klubben/blob/master/Extension/Sketches/layout2.png)
 ![Extension Sketches](https://github.com/skatun/klubben/blob/master/Extension/Sketches/layout3.png)
-
+![Extension Sketches](https://github.com/skatun/klubben/blob/master/Extension/Sketches/2.jpg)
 ## Landscaping
 
 Explore our [landscaping](landscaping) details. Our landscaping journey has already begun with the removal of bushes and trees. Our main objective is to create a joyful space for both children and adults, where we can spend quality time with friends and family. We're aiming for low-maintenance upkeep, with occasional high-pressure washing of the rocks every other year. We're even prepping the lawn for a robot mower, and our vision includes a vegetable garden and a greenhouse. Since water activities are central to us, we're incorporating the [harbour](harbour) into the landscaping.
