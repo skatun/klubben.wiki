@@ -33,32 +33,32 @@ So currently we only have two bedrooms, so we are missing:
 
 So we have made quite some iterations of 3D models of the extension,they can all be viewed online by clicking the links in the tables below. The first in the list is the latest version i.e the newest date
 
-|Date|Comment|
-|---|---|
-|[2023_04_05](https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2023_04_05.3ds)||
-|[2023_03_31](https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2023_03_31.3ds)||
-|[2023_03_29](https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2023_03_29.3ds)||
-|[2023_03_25](https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2023_03_25.3ds)||
-|[2023_03_05](https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2023_03_05.3ds)||
-|[2023_03_03](https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2023_03_03.3ds)||
-|[2023_03_01](https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2023_03_01.3ds)|Kitchen option 3|
-|[2023_02_26](https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2023_02_26.3ds)|Kitchen option 2|
-|[2023_02_08](https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2023_02_08.3ds)||
-|[2023_02_07](https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2023_02_07.3ds)||
-|[2023_01_29](https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2023_01_29.3ds)||
-|[2023_01_15](https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2023_01_15.3ds)||
-|[2022_11_08](https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_11_08.3ds)||
-|[2022_10_23](https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_10_23.3ds)||
-|[2022_09_29](https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_09_29.3ds)||
-|[2022_09_24](https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_09_24.3ds)||
-|[2022_08_02](https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_08_02.3ds)||
-|[2022_05_30](https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_05_30.3ds)||
-|[2022_05_18](https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_05_18.3ds)||
-|[2022_02_12](https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_02_12.3ds)||
-|[2022_02_10](https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_02_10.3ds)||
-|[2022_02_02](https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_02_02.3ds)||
-|[2022_01_15](https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_01_15.3ds)||
-|[2022_01_09](https://kovacsv.hu/3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_01_09.3ds)||
+| Date | Comment |
+|------|---------|
+|[2023_04_05](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2023_04_05.3ds)||
+|[2023_03_31](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2023_03_31.3ds)||
+|[2023_03_29](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2023_03_29.3ds)||
+|[2023_03_25](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2023_03_25.3ds)||
+|[2023_03_05](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2023_03_05.3ds)||
+|[2023_03_03](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2023_03_03.3ds)||
+|[2023_03_01](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2023_03_01.3ds)|Kitchen option 3|
+|[2023_02_26](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2023_02_26.3ds)|Kitchen option 2|
+|[2023_02_08](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2023_02_08.3ds)||
+|[2023_02_07](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2023_02_07.3ds)||
+|[2023_01_29](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2023_01_29.3ds)||
+|[2023_01_15](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2023_01_15.3ds)||
+|[2022_11_08](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_11_08.3ds)||
+|[2022_10_23](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_10_23.3ds)||
+|[2022_09_29](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_09_29.3ds)||
+|[2022_09_24](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_09_24.3ds)||
+|[2022_08_02](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_08_02.3ds)||
+|[2022_05_30](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_05_30.3ds)||
+|[2022_05_18](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_05_18.3ds)||
+|[2022_02_12](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_02_12.3ds)||
+|[2022_02_10](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_02_10.3ds)||
+|[2022_02_02](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_02_02.3ds)||
+|[2022_01_15](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_01_15.3ds)||
+|[2022_01_09](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2022_01_09.3ds)||
 
 # 2D drawings
 Some 2D drawings have been extracted from the model however they are not always up to date with the 3D model
