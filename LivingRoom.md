@@ -19,6 +19,8 @@ Sendt prisforespørsel til:
 * Trappekompaniet
 * Stryntrappa
 * BergenTømrar
+* Trappespesialisten
+* Trappemakeren
 
 
 ## [Trappekompaniet](https://trappekompaniet.no/trapper/)
