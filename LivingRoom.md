@@ -18,6 +18,9 @@ Sendt prisforespørsel til:
 * Bergentrappedesign
 * Trappekompaniet
 * Stryntrappa
+* BergenTømrar
+
+
 ## [Trappekompaniet](https://trappekompaniet.no/trapper/)
 > https://trappekompaniet.no/trapper/innvendige/tyra/tyra-gs/
 
