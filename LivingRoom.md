@@ -7,20 +7,32 @@ When it come to the stairs its a bit tricky. Orginally we wanted to have floatin
 
 
 The dimmension of the stairs is:
-* høyde til topp etasjeskille 2615mm
-* bredde inkl vanger <900mm
-* lengde <3000mm
+* Height total is 2655mm
+* Max length of stairs is 3295mm
+* Max width is 1000mm
+* Support beam below stairs no more than 830mm from wall
+* Max landing length is 1100mm
+
+Dimension of railing 
+* Length 3225
+* Width from wall 1480mm
 
 There are several companies on the market delivering stairs:
 
-Sendt prisforespørsel til:
-* Vestlandstrappen
-* Bergentrappedesign
-* Trappekompaniet
-* Stryntrappa
-* BergenTømrar
-* Trappespesialisten
-* Trappemakeren
+Quote are sent to:
+
+| Company             | Price | Glass Thickness | Material |
+| ------------------- | ----- | --------------- | -------- |
+| Vestlandstrappen    |       |                 |          |
+| Bergentrappedesign  |       |                 |          |
+| [Trappekompaniet](https://trappekompaniet.no)     |       |                 |          |
+| [Stryntrappa](https://www.stryntrappa.no)         |       |                 |          |
+| BergenTømrar        | 12 280 EUR without VAT      |                 |          |
+| Trappespesialisten  |       |                 |          |
+| Trappemakeren       |       |                 |          |
+|  Stepsta                |126875 |  6mm | |
+| Sjølingstad|  195179.50     |        12mm         |   Ash Heltre       |
+
 
 
 
