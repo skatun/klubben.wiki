@@ -31,7 +31,7 @@ Quote are sent to:
 | [Stryntrappa](https://www.stryntrappa.no)         |       |                 |          |
 | BergenTømrar        | 12 280 EUR without VAT      |                 |          |
 | Trappespesialisten  |   249313    | 16.76mm                |          |
-| Trappemakeren       |       |                 |          |
+| Trappemakeren       |     157480  |  8+8mm               |          |
 |  Stepsta                |126875 |  6mm | |
 | Sjølingstad|  195179.50     |        12mm         |   Ash Heltre       |
 
