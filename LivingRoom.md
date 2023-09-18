@@ -5,6 +5,8 @@ The plan is to get a new floor in the living room, however todo this we need new
 When it come to the stairs its a bit tricky. Orginally we wanted to have floating stairs, however with a hanging chimney and needed support for this it becomes a bit tricky. Also the floating stairs seems to come with an extremly high price tag.
 
 
+[3D model](https://csstorageportal.azurewebsites.net/Compass3DModel/Compass3DModel/dc9078cb-94ae-4a2e-99fb-b163fe8a92bf)
+
 
 The dimmension of the stairs is:
 * Height total is 2655mm
