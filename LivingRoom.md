@@ -28,7 +28,7 @@ Quote are sent to:
 | Vestlandstrappen    |       |                 |          |
 | Bergentrappedesign  |       |                 |          |
 | [Trappekompaniet](https://trappekompaniet.no)     |       |                 |          |
-| [Stryntrappa](https://www.stryntrappa.no)         |       |                 |          |
+| [Stryntrappa](https://www.stryntrappa.no)         |   173980    |                 |          |
 | BergenTømrar        | 12 280 EUR without VAT      |                 |          |
 | Trappespesialisten  |   249313    | 16.76mm                |          |
 | [Trappemakeren](http://www.trappemakeren.no/spesialtrapp-med-lagring-under/)       |     157480  |  8+8mm               |          |
