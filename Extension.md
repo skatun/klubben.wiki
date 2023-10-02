@@ -20,6 +20,35 @@ So currently we only have two bedrooms, so we are missing:
 * tv room 
 * kids playroom
 
+
+# Area's
+
+| Item             | Size1 (m²) | Size2 (m²) |
+|------------------|------------|------------|
+| P rom/srom       | 195.9 m²   | 150.7 m²   |
+| Sov1             | 9.6 m²     | 0 m²       |
+| Sov2             | 11 m²      | 0 m²       |
+| Kjøkken stue     | 32.4 m²    | 1 m²       |
+| Bad              | 7.6 m²     | 0 m²       |
+| WC               | 4.1 m²     | 0 m²       |
+| Gang             | 11.3 m²    | 1.3 m²     |
+| Gang Ny          | 2.5 m²     | 0 m²       |
+| Trapp            | 12.2 m²    | 0 m²       |
+| Vaskerom         | 0 m²       | 12.9 m²    |
+| Garasje          | 0 m²       | 55.3 m²    |
+| Sykkelbod/Lager  | 0 m²       | 16 m²      |
+| Bod              | 0 m²       | 6.6 m²     |
+| Teknisk Rom      | 0 m²       | 47 m²      |
+| Stue             | 32.6 m²    | 0 m²       |
+| Gjesterom        | 7.9 m²     | 0 m²       |
+| Bad              | 12.6 m²    | 0 m²       |
+| Master Bed       | 14.1 m²    | 0 m²       |
+| WIC              | 0 m²       | 10.6 m²    |
+| Trapp            | 3 m²       | 0 m²       |
+| Gang             | 15 m²      | 0 m²       |
+| Kjøkken          | 20 m²      | 0 m²       |
+
+
 # Drawings sent for approval
 |Type|
 |---|
