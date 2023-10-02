@@ -14,18 +14,19 @@ We've introduced a new layout, although it might be slightly outdated. You can f
 
 |Floor|Total|Living Area|Storage Area|Primary Area|Secondary Area|
 |---|---|---|---|---|---|
-|Attic|32|32|0|Office||
-|Floor|90|89|1|Bathroom, Living/Kitchen, Bedroom 1, Bedroom 2, Hallway, Laundry Room|Storage Room|
-|Total|122|121|1|BYA|102|
+|Attic|32m²|32m²|0m²|Office||
+|Floor|90m²|89m²|1m²|Bathroom, Living/Kitchen, Bedroom 1, Bedroom 2, Hallway, Laundry Room|Storage Room|
+|Total|122m²|121m²|1m²|BYA|102m²|
 
 - **Garage Area**
 
 |Floor|Total|Living Area|Storage Area|Primary Area|Secondary Area|
 |---|---|---|---|---|---|
-|Garage|26|26|0|Garage||
-|Total|26|26|0|BYA|28|
+|Garage|26m²|26m²|0m²|Garage||
+|Total|26m²|26m²|0m²|BYA|28m²|
 
 - **BYA**
+
 | Item     | Size   |
 |----------|--------|
 | House    | 102m²  |
