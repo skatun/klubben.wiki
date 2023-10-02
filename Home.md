@@ -16,14 +16,25 @@ We've introduced a new layout, although it might be slightly outdated. You can f
 |---|---|---|---|---|---|
 |Attic|32|32|0|Office||
 |Floor|90|89|1|Bathroom, Living/Kitchen, Bedroom 1, Bedroom 2, Hallway, Laundry Room|Storage Room|
-|Total|122|121|1|||
+|Total|122|121|1|BYA|102|
 
 - **Garage Area**
 
 |Floor|Total|Living Area|Storage Area|Primary Area|Secondary Area|
 |---|---|---|---|---|---|
 |Garage|26|26|0|Garage||
-|Total|26|26|0|||
+|Total|26|26|0|BYA|28|
+
+- **BYA**
+| Item     | Size   |
+|----------|--------|
+| House    | 102m²  |
+| Garage   | 28m²   |
+| Parking  | 15m²   |
+| Total    | 145m²  |
+
+
+
 
 - **Coastal Areas**
 
