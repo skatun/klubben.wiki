@@ -27,8 +27,8 @@ Quote are sent to:
 | --------------------------------------- | ---------- | ------------------ | --------------- | ------------------- |
 | Vestlandstrappen                        | 184625     |                    |                 |                   |
 | Bergentrappedesign                      |            |                    |                 |                   |
-| [Trappekompaniet](https://trappekompaniet.no) | 157480     |                    |                 |                   |
-| [Stryntrappa](https://www.stryntrappa.no) | 173980     |                    |                 |24329 & 6285 & 2809      |
+| [Trappekompaniet](https://trappekompaniet.no) | 157480     |                    |                 |27000& & 5000|
+| [Stryntrappa](https://www.stryntrappa.no) | 173980     |                    |                 |24329 & 6285 & 2809|
 | BergenTømrar                            | 142081      |                |                 |                   |
 | [Trappespesialisten](www.trappespesialisten.no) | 249313     | 16.76       |                 |                |
 | [Trappemakeren](http://www.trappemakeren.no/spesialtrapp-med-lagring-under/) | Outside working area | 8+8mm | | |
