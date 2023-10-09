@@ -25,7 +25,7 @@ Quote are sent to:
 
 | Company                                 | Price      | Glass Thickness    | Material       |Assembly cost & Shipping & Meassurements|
 | --------------------------------------- | ---------- | ------------------ | --------------- | ------------------- |
-| Vestlandstrappen                        | 184625     |                    |                 |INKL & INKL &                   |
+| [Vestlandstrappen](https://vestlandstrappen.no/)                        | 184625     |                 |            |INKL & INKL &                   |
 | Bergentrappedesign                      |            |                    |                 |                   |
 | [Trappekompaniet](https://trappekompaniet.no) | 157480     |                    |                 |27000& & 5000|
 | [Stryntrappa](https://www.stryntrappa.no) | 173980     |                    |                 |24329 & 6285 & 2809|
