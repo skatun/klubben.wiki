@@ -23,17 +23,18 @@ There are several companies on the market delivering stairs:
 
 Quote are sent to:
 
-| Company                                 | Price      | Glass Thickness    | Material       |Assembly cost & Shipping & Meassurements|
-| --------------------------------------- | ---------- | ------------------ | --------------- | ------------------- |
-| [Vestlandstrappen](https://vestlandstrappen.no/)                        | 184625     |                 |            |INKL & INKL &                   |
-| Bergentrappedesign                      |            |                    |                 |                   |
-| [Trappekompaniet](https://trappekompaniet.no) | 157480     |                    |                 |27000& & 5000|
-| [Stryntrappa](https://www.stryntrappa.no) | 173980     |                    |                 |24329 & 6285 & 2809|
-| BergenTømrar                            | 142081      |                |                 |                   |
-| [Trappespesialisten](www.trappespesialisten.no) | 249313     | 16.76       |                 |                |
-| [Trappemakeren](http://www.trappemakeren.no/spesialtrapp-med-lagring-under/) | Outside working area | 8+8mm | | |
-| [Stepsta](stepsta.se)                   | 126875     | 6                |                 |                   |
-| Sjølingstad                             | 195179   | 12               | Ash Heltre      |                   |
+| Company                                 | Price             | Glass Thickness    | Material       | Assembly Cost | Shipping Cost | Measurements    |
+| --------------------------------------- | ----------------- | ------------------ | --------------- | ------------- | ------------- | --------------- |
+| [Vestlandstrappen](https://vestlandstrappen.no/)                        | 184625            |                   |                 | INKL          | INKL          |                |
+| Bergentrappedesign                      |                   |                   |                 |               |               |                |
+| [Trappekompaniet](https://trappekompaniet.no) | 157480            |                   |                 | 27000         |               | 5000           |
+| [Stryntrappa](https://www.stryntrappa.no) | 173980            |                   |                 | 24329         | 6285          | 2809           |
+| BergenTømrar                            | 142081            |                   |                 |               |               |                |
+| ~~[Trappespesialisten](www.trappespesialisten.no)~~ | ~~249313~~            | ~~16.76~~             |                 |               |               |                |
+| [Trappemakeren](http://www.trappemakeren.no/spesialtrapp-med-lagring-under/) | Outside working area | 8+8mm           |                 |               |               |                |
+| [Stepsta](stepsta.se)                   | 126875            | 6                |                 |               |               |                |
+| ~~[Sjølingstad](https://sjolingstadtrapp.no/)  (Lindesnes)~~                        | ~~195179~~            | ~~12~~               | ~~Ash Heltre~~      |               |               |                |
+
 
 
 
