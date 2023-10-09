@@ -30,7 +30,7 @@ Quote are sent to:
 | [Trappekompaniet](https://trappekompaniet.no) | 157480     |                    |                 |                   |
 | [Stryntrappa](https://www.stryntrappa.no) | 173980     |                    |                 |                   |
 | BergenTømrar                            | 142081      |                |                 |                   |
-| Trappespesialisten                      | 249313     | 16.76             |                 |                   |
+| [Trappespesialisten]([www.trappespesialisten.no](http://www.trappespesialisten.no/)                      | 249313     | 16.76             |                 |                   |
 | [Trappemakeren](http://www.trappemakeren.no/spesialtrapp-med-lagring-under/) | Outside working area | 8+8mm | | |
 | [Stepsta](stepsta.se)                   | 126875     | 6                |                 |                   |
 | Sjølingstad                             | 195179   | 12               | Ash Heltre      |                   |
