@@ -23,12 +23,12 @@ There are several companies on the market delivering stairs:
 
 Quote are sent to:
 
-| Company                                 | Price      | Glass Thickness    | Material       | Inclusive Assembly |
+| Company                                 | Price      | Glass Thickness    | Material       |Assembly cost & Shipping & Meassurements|
 | --------------------------------------- | ---------- | ------------------ | --------------- | ------------------- |
 | Vestlandstrappen                        | 184625     |                    |                 |                   |
 | Bergentrappedesign                      |            |                    |                 |                   |
 | [Trappekompaniet](https://trappekompaniet.no) | 157480     |                    |                 |                   |
-| [Stryntrappa](https://www.stryntrappa.no) | 173980     |                    |                 |                   |
+| [Stryntrappa](https://www.stryntrappa.no) | 173980     |                    |                 |24329 & 6285 & 2809      |
 | BergenTømrar                            | 142081      |                |                 |                   |
 | [Trappespesialisten](www.trappespesialisten.no) | 249313     | 16.76       |                 |                |
 | [Trappemakeren](http://www.trappemakeren.no/spesialtrapp-med-lagring-under/) | Outside working area | 8+8mm | | |
