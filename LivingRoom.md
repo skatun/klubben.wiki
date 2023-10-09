@@ -32,7 +32,7 @@ Quote are sent to:
 | BergenTømrar                            | 142081            | EU production     |                   |                 |               |               |                |
 | ~~[Trappespesialisten](www.trappespesialisten.no)~~ | ~~249313~~            |                   | ~~16.76~~             |                 |               |               |                |
 | ~~[Trappemakeren](http://www.trappemakeren.no/spesialtrapp-med-lagring-under/)~~| ~~Outside working area~~ |  ~~8+8mm ~~           |                 |               |               |                |
-| [Stepsta](stepsta.se)                   | 126875            | EU production     | 6                 |    Sverige             |               |               |                |
+| [Stepsta](stepsta.se)                   | 126875            | EU production     | 6                 |    Sverige             |               |               |  INKL              |
 | ~~[Sjølingstad](https://sjolingstadtrapp.no/)  (Lindesnes)~~                        | ~~195179~~            |  Lindesnes                 | ~~12~~               | ~~Ash Heltre~~      |               |               |                |
 
 
