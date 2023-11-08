@@ -20,9 +20,11 @@ Dimension of railing
 
 ## 3D
 [3D model v1](https://csstorageportal.azurewebsites.net/Compass3DModel/Compass3DModel/dc9078cb-94ae-4a2e-99fb-b163fe8a92bf)
+
 [3D model v2](https://csstorageportal.azurewebsites.net/Compass3DModel/Compass3DModel/ad388e56-42cd-4f41-8ba3-271781e28c0b)
-[3D viewer v1]
-[
+
+[3D viewer v1](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/LivinRoom/Stairs/3D/Norway%20reconstruction_stair_4steps.3ds)
+[3D viewer v2](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/LivinRoom/Stairs/3D/Norway%20reconstruction_stair_5steps.3ds)
 ## Offers
 There are several companies on the market delivering stairs:
 
