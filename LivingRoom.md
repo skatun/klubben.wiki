@@ -24,6 +24,7 @@ Dimension of railing
 [3D model v2](https://csstorageportal.azurewebsites.net/Compass3DModel/Compass3DModel/ad388e56-42cd-4f41-8ba3-271781e28c0b)
 
 [3D viewer v1](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/LivinRoom/Stairs/3D/Norway%20reconstruction_stair_4steps.3ds)
+
 [3D viewer v2](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/LivinRoom/Stairs/3D/Norway%20reconstruction_stair_5steps.3ds)
 ## Offers
 There are several companies on the market delivering stairs:
@@ -34,13 +35,13 @@ Quote are sent to:
 | --------------------------------------- | ----------------- | ----------------- | ------------------ | --------------- | ------------- | ------------- | --------------- |
 | [Vestlandstrappen](https://vestlandstrappen.no/)                        | 161125            |                   |                   |     Fingerskjøt eik            | 23500          | INKL          |     INKL           |
 | [Bergentrappedesign](https://bergentrappedesign.no/)             |  196000                 |     Arna           | 12.76                 |     Helsatv ask         |  15500             |            3000   |           1500     |
-| [Trappekompaniet](https://trappekompaniet.no) | 157480            |                   |                   |                 | 27000         |               | 5000           |
-| [Stryntrappa](https://www.stryntrappa.no) | 173980            |   Stryn /Hagerup               |                   |                 | 24329         | 6285          | 2809           |
+| [Trappekompaniet](https://trappekompaniet.no) | [157480](https://github.com/skatun/klubben/blob/master/LivinRoom/Stairs/Offers/Tilbud1515.pdf)            |                   |                   |                 | 27000         |               | 5000           |
+| [Stryntrappa](https://www.stryntrappa.no) | [173980](https://github.com/skatun/klubben/blob/master/LivinRoom/Stairs/Offers/Tilbud426429_del5_v1.PDF)            |   Stryn /Hagerup               |                   |                 | 24329         | 6285          | 2809           |
 | BergenTømrar                            | 184739           | EU production     |                   |                 |     INKL          |       INKL        |        INKL        |
 | ~~[Trappespesialisten](www.trappespesialisten.no)~~ | ~~249313~~            |                   | ~~16.76~~             |                 |               |               |                |
 | ~~[Trappemakeren](http://www.trappemakeren.no/spesialtrapp-med-lagring-under/)~~| ~~Outside working area~~ |  ~~8+8mm~~           |                 |               |               |                |
-| [Stepsta](stepsta.se)                   | 126875            | EU production     | 6                 |    Sverige             |               |               |  INKL              |
-| ~~[Sjølingstad](https://sjolingstadtrapp.no/)  (Lindesnes)~~                        | ~~195179~~            |  ~~Lindesnes~~                 | ~~12~~               | ~~Ash Heltre~~      |               |               |                |
+| [Stepsta](stepsta.se)                   | [126875](https://github.com/skatun/klubben/blob/master/LivinRoom/Stairs/Offers/2023-09-08.pdf)            | EU production     | 6                 |    Sverige             |               |               |  INKL              |
+| ~~[Sjølingstad](https://sjolingstadtrapp.no/)  (Lindesnes)~~                        | ~~[195179](https://github.com/skatun/klubben/blob/master/LivinRoom/Stairs/Offers/3771%20TILBUD%20ASK%20TRAPP%20UTEN%20MONTASJE.pdf)~~            |  ~~Lindesnes~~                 | ~~12~~               | ~~Ash Heltre~~      |               |               |                |
 
 
 
