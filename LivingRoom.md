@@ -5,9 +5,8 @@ The plan is to get a new floor in the living room, however todo this we need new
 When it come to the stairs its a bit tricky. Orginally we wanted to have floating stairs, however with a hanging chimney and needed support for this it becomes a bit tricky. Also the floating stairs seems to come with an extremly high price tag.
 
 
-[3D model](https://csstorageportal.azurewebsites.net/Compass3DModel/Compass3DModel/dc9078cb-94ae-4a2e-99fb-b163fe8a92bf)
 
-
+## Dimmensions
 The dimmension of the stairs is:
 * Height total is 2655mm
 * Max length of stairs is 3295mm
@@ -19,6 +18,12 @@ Dimension of railing
 * Length 3225
 * Width from wall 1480mm
 
+## 3D
+[3D model v1](https://csstorageportal.azurewebsites.net/Compass3DModel/Compass3DModel/dc9078cb-94ae-4a2e-99fb-b163fe8a92bf)
+[3D model v2](https://csstorageportal.azurewebsites.net/Compass3DModel/Compass3DModel/ad388e56-42cd-4f41-8ba3-271781e28c0b)
+[3D viewer v1]
+[
+## Offers
 There are several companies on the market delivering stairs:
 
 Quote are sent to:
@@ -59,6 +64,6 @@ Quote are sent to:
 > https://www.escalia.no/trapper/osaka
 
 # Fireplace
-The current fireplace takes up a lot of space both physical and visual in the living room. The Chimney is leca chimney and its not ventilated, so a new modern ventilated steel pipe has been ordered as well as a hanging chimney. However the new chimeny needs support in the floor to carry the whole weight of the new fireplace.
+The current fireplace takes up a lot of space both physical and visual in the living room. The Chimney is leca chimney and its not ventilated, so a new modern ventilated steel pipe has been ordered as well as a hanging chimney. However the new chimeny needs support in the floor to carry the whole weight of the new fireplace. The ME ceiling was the one opted for this has a safety distance of 100mm
 
 
