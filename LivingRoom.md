@@ -33,6 +33,7 @@ Quote are sent to:
 
 | Company                                 | Price             | Note              | Glass Thickness    | Material       | Assembly Cost | Shipping Cost | Measurements    |
 | --------------------------------------- | ----------------- | ----------------- | ------------------ | --------------- | ------------- | ------------- | --------------- |
+| [Fagmøbler](https://faginnredning.no/)                        | 78125            |     Rolvsvåg              |                   |     Fingerskjøt ask 11375, helstav ask 25000,helstav eik 30500           | 21500          | INKL          |     INKL           |
 | [Vestlandstrappen](https://vestlandstrappen.no/)                        | 161125            |                   |                   |     Fingerskjøt eik            | 23500          | INKL          |     INKL           |
 | [Bergentrappedesign](https://bergentrappedesign.no/)             |  [196000](https://github.com/skatun/klubben/blob/master/LivinRoom/Stairs/Offers/Tilbud1515.pdf)                 |     Arna           | 12.76                 |     Helsatv ask         |  15500             |            3000   |           1500     |
 | [Trappekompaniet](https://trappekompaniet.no) | 159290            |                   |                   |Helstav Ask 14200                 | 27000         |               | 5000           |
