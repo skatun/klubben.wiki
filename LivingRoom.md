@@ -3,7 +3,7 @@ The plan is to get a new floor in the living room, however todo this we need new
 
 # Stairs
 When it come to the stairs its a bit tricky. Orginally we wanted to have floating stairs, however with a hanging chimney and needed support for this it becomes a bit tricky. Also the floating stairs seems to come with an extremly high price tag.
-![New House](https://github.com/skatun/klubben/blob/master/Pics/main.jpg)
+
 ![View1](https://github.com/skatun/klubben/blob/master/LivingRoom/Stairs/Sketches/01.jpg)
 ![View2](https://github.com/skatun/klubben/blob/master/LivingRoom/Stairs/Sketches/02.jpg)
 ![View3](https://github.com/skatun/klubben/blob/master/LivingRoom/Stairs/Sketches/03.jpg)
