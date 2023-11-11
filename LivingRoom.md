@@ -4,7 +4,9 @@ The plan is to get a new floor in the living room, however todo this we need new
 # Stairs
 When it come to the stairs its a bit tricky. Orginally we wanted to have floating stairs, however with a hanging chimney and needed support for this it becomes a bit tricky. Also the floating stairs seems to come with an extremly high price tag.
 
-
+![](https://github.com/skatun/klubben/tree/master/LivingRoom/Stairs/Sketches/01.jpg)
+![](https://github.com/skatun/klubben/tree/master/LivingRoom/Stairs/Sketches/02.jpg)
+![](https://github.com/skatun/klubben/tree/master/LivingRoom/Stairs/Sketches/03.jpg)
 
 ## Dimmensions
 The dimmension of the stairs is:
@@ -23,9 +25,9 @@ Dimension of railing
 
 [3D model v2](https://csstorageportal.azurewebsites.net/Compass3DModel/Compass3DModel/ad388e56-42cd-4f41-8ba3-271781e28c0b)
 
-[3D viewer v1](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/LivinRoom/Stairs/3D/Norway%20reconstruction_stair_4steps.3ds)
+[3D viewer v1](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/LivingRoom/Stairs/3D/Norway%20reconstruction_stair_4steps.3ds)
 
-[3D viewer v2](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/LivinRoom/Stairs/3D/Norway%20reconstruction_stair_5steps.3ds)
+[3D viewer v2](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/LivingRoom/Stairs/3D/Norway%20reconstruction_stair_5steps.3ds)
 ## Offers
 There are several companies on the market delivering stairs:
 
@@ -35,14 +37,14 @@ Quote are sent to:
 | --------------------------------------- | ----------------- | ----------------- | ------------------ | --------------- | ------------- | ------------- | --------------- |
 | [Fagmøbler](https://faginnredning.no/)                        | 78125            |     Rolvsvåg              |                   |     Fingerskjøt ask 11375, helstav ask 25000,helstav eik 30500           | 21500          | INKL          |     INKL           |
 | [Vestlandstrappen](https://vestlandstrappen.no/)                        | 161125            |                   |                   |     Fingerskjøt eik            | 23500          | INKL          |     INKL           |
-| [Bergentrappedesign](https://bergentrappedesign.no/)             |  [196000](https://github.com/skatun/klubben/blob/master/LivinRoom/Stairs/Offers/Tilbud1515.pdf)                 |     Arna           | 12.76                 |     Helsatv ask         |  15500             |            3000   |           1500     |
+| [Bergentrappedesign](https://bergentrappedesign.no/)             |  [196000](https://github.com/skatun/klubben/blob/master/LivingRoom/Stairs/Offers/Tilbud1515.pdf)                 |     Arna           | 12.76                 |     Helsatv ask         |  15500             |            3000   |           1500     |
 | [Trappekompaniet](https://trappekompaniet.no) | 159290            |                   |                   |Helstav Ask 14200                 | 27000         |               | 5000           |
-| [Stryntrappa](https://www.stryntrappa.no) | [217475](https://github.com/skatun/klubben/blob/master/LivinRoom/Stairs/Offers/Tilbud426429_del5_v1.PDF)            |   Stryn /Hagerup               |                   |                 | 24329         | 6285          | 2809           |
+| [Stryntrappa](https://www.stryntrappa.no) | [217475](https://github.com/skatun/klubben/blob/master/LivingRoom/Stairs/Offers/Tilbud426429_del5_v1.PDF)            |   Stryn /Hagerup               |                   |                 | 24329         | 6285          | 2809           |
 | BergenTømrar                            | 184739           | EU production     |                   |                 |     INKL          |       INKL        |        INKL        |
 | ~~[Trappespesialisten](www.trappespesialisten.no)~~ | ~~249313~~            |                   | ~~16.76~~             |                 |               |               |                |
 | ~~[Trappemakeren](http://www.trappemakeren.no/spesialtrapp-med-lagring-under/)~~| ~~Outside working area~~ |  ~~8+8mm~~           |                 |               |               |                |
-| [Stepsta](stepsta.se)                   | [126875](https://github.com/skatun/klubben/blob/master/LivinRoom/Stairs/Offers/2023-09-08.pdf)            | EU production     | 6                 |    Sverige             |               |               |  INKL              |
-| ~~[Sjølingstad](https://sjolingstadtrapp.no/)  (Lindesnes)~~                        | ~~[195179](https://github.com/skatun/klubben/blob/master/LivinRoom/Stairs/Offers/3771%20TILBUD%20ASK%20TRAPP%20UTEN%20MONTASJE.pdf)~~            |  ~~Lindesnes~~                 | ~~12~~               | ~~Ash Heltre~~      |               |               |                |
+| [Stepsta](stepsta.se)                   | [126875](https://github.com/skatun/klubben/blob/master/LivingRoom/Stairs/Offers/2023-09-08.pdf)            | EU production     | 6                 |    Sverige             |               |               |  INKL              |
+| ~~[Sjølingstad](https://sjolingstadtrapp.no/)  (Lindesnes)~~                        | ~~[195179](https://github.com/skatun/klubben/blob/master/LivingRoom/Stairs/Offers/3771%20TILBUD%20ASK%20TRAPP%20UTEN%20MONTASJE.pdf)~~            |  ~~Lindesnes~~                 | ~~12~~               | ~~Ash Heltre~~      |               |               |                |
 
 
 
