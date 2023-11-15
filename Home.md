@@ -5,10 +5,9 @@ Navigate using the right-side navigation pane or use the links provided below. B
 ## Current
 
 ![New House](https://github.com/skatun/klubben/blob/master/Pics/main.jpg)
+The original house were used as an office building for the fish farm industry, it had 3 changing rooms with showers, seperate toilet, lunch break room and a confernce room upstair. So not particaluar family friendly house. It was built by Bjørnalaks back in 1987, finished in 1989. When the fishfarm went bankrupt in 1992 and Ola G and Alvhild bought the house and  the 3500sqm land around it, the rest of the belongings to Bjørnalaks were bought by the nearby farm. We bought the place 1st of October 2019, but moved in 6th of June 2020 when Arianna was born.
 
-We've introduced a new layout, although it might be slightly outdated. You can find the layout [here](https://github.com/skatun/klubben/blob/master/house/newLayout/Klubben-LAYOUT.pdf).
-
-![New Layout](https://github.com/skatun/klubben/blob/master/house/newLayout/newLayout.png)
+Currently we are working on renovating the living room, that's the last remaining room downstairs to renovate, when this is done we can finally relax a bit and enjoy living in the house before turning our energy to upstairs.
 
 - **House Area**
 
