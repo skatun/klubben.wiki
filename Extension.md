@@ -23,9 +23,9 @@ So currently we only have two bedrooms, so we are missing:
 
 # Area's
 
-| Item             | Size1 (m²) | Size2 (m²) |
+| Item             | P rom (m²) | S rom (m²) |
 |------------------|------------|------------|
-| P rom/srom       | 195.9 m²   | 150.7 m²   |
+|Total             | 195.9 m²   | 150.7 m²   |
 | Sov1             | 9.6 m²     | 0 m²       |
 | Sov2             | 11 m²      | 0 m²       |
 | Kjøkken stue     | 32.4 m²    | 1 m²       |
