@@ -10,8 +10,12 @@ We have installed new windows and the ones we have ordered can be seen [here](ht
 # Insulation
 I have done a quick calculation to see whatever using glava extreme(lambda 0.032w/m^2K) is an economical choice over glava proff 34(lambda 0.034w/m^2K). Todo so I assumed a temperture difference of 10C and a electricity price of 1.5kr/kwh. And the conclusion is that you need around 100 years before its beneficial to use extreme.
 
-# Energy generation
+## Walls 
+Outer walls have 15cm + 5cm, except of washing room west wall, loft north wall that has just 15cm since this wall be internal wall in future/ removed
+Internal Ceiling is 20cm, external ceiling is 20cm+5cm+5cm in old part, new part is planned for 35cm, loft part where not strip ceiling is 20cm+5cm, loft part where will be roof lift is 20cm. In triangles there is 20cm, and in knee walls there are 15cm except where the doors are which are 0cm 
 
+# Energy generation
+Currently we have 20kwp with solar installed, the plan for the future is shown below.
 [Energyplan](https://github.com/skatun/klubben/blob/master/Electrical/net%20scheme.pdf)
 
 # Weather
