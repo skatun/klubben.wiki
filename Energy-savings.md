@@ -1,44 +1,40 @@
 # Windows
 We have installed new windows and the ones we have ordered can be seen [here](https://github.com/skatun/klubben/tree/master/house/Window). The pdf showing the windows are [here](https://github.com/skatun/klubben/blob/master/house/Window/windows.pdf)
 
-| Window Name | W x H Size | Nominal Sill Height from the Floor | Quantity | Location| Comment |
-|-------------|------------|---------------------------------------|----------|---------|----------|
-| WD - 01 A   | 1,150×1,633 | 22                                    | 1        | South Wall | Living room, old house (ordered) |
-| WD - 01 B   | 1,150×1,633 | 22                                    | 1        | South Wall | Living room, old house (ordered) |
-| WD - 02 A   | 1,150×2,384 | 22                                    | 1        | South Wall | Living room, old house (ordered) |
-| WD - 02 B   | 1,150×2,384 | 22                                    | 1        | South Wall | Living room, old house (ordered) |
-| WD - 03     | 2,300×1,540 | 400                                   | 1        | South Wall | Living room, old house (installed) |
-| WD - 04     | 2,457×1,100 | 900                                   | 1        | West Wall | Living room, old house (installed) |
-| WD - 05     | 1,200×1,100 | 900                                   | 1        | West Wall | Kitchen, old house (new) |
-| WD - 06     | 3,100×2,000 | 0                                     | 1        | East Wall | Kitchen, old house (new) |
-| WD - 07     | 3,315×1,990 | 0                                     | 1        | East Wall | Living room, old house (installed) |
-| WD - 08     | 2,450×1,990 | 0                                     | 1        | East Wall | Bedroom 1, old house (installed) |
-| WD - 09 A   | 2,000×2,000 | 1,245                                 | 3        | West Wall | Bedroom 2, old house (installed) |
-| WD - 09 B   | 2,000×2,000 | 1,050                                 | 1        | South Wall | Living room, new Extension, second floor (new) |
-| WD - 10     | 2,000×868   | 3,050                                 | 1        | South Wall | Staircase, new Extension, second floor (new) |
-| WD - 11     | 2,000×1,000 | 3,245                                 | 5        | East Wall | Living room, new Extension, second floor (new) |
-| WD - 12     | 2,150×2,600 | 0                                     | 1        | West Wall | Living room, new Extension, second floor (new) |
-| WD - 13     | 2,500×2,600 | 0                                     | 1        | West Wall | Living room, new Extension, second floor (new) |
-| WD - 14     | 1,000×1,750 | 350                                   | 1        | West Wall | Workshop/Storage, new Extension (new) |
-| WD - 15     | 1,000×1,000 | 1,100                                 | 5        | West Wall | Garage, new Extension (new) |
-| WD - 16     | 1,000×2,600 | 0                                     | 3        | North and West Wall | Living room, new Extension, second floor (new) |
-| WD - 17 A   | 1,000×1,546 | 2,600                                 | 1        | North Wall | Living room, new Extension, second floor (new) |
-| WD - 17 B   | 1,000×911   | 2,600                                 | 1        | North Wall | Guest Bedroom, new Extension, second floor (new) |
-| WD - 18 A   | 2,000×2,000 | 0                                     | 1        | North Wall | Guest Bedroom, new Extension, second floor (new) |
-| WD - 19     | 2,000×1,193 | 1,800                                 | 1        | South Wall | Guest Bedroom, new Extension, second floor (new) |
-| WD - 20     | 2,000×800   | 1,800                                 | 1        | East Wall | Guest Bedroom, new Extension, second floor (new) |
-| WD - 21     | 1,750×2,000 | 0                                     | 1        | East Wall | Hobby Room, new Extension (new) |
-| WD - 22A    | 600×1,000   | 1,000                                 | 1        | East Wall | Master Bathroom, new Extension, second floor (new) |
-| WD - 22B    | 600×1,000   | 1,000                                 | 1        | East Wall | Powder room, new Extension, second floor (new) |
-| WD - 23     | 1,000×1,191 | 1,550                                 | 1        | North Wall | Master Bathroom, new Extension, second floor (new) |
-| WD - 24     | 1,000×750   | 800                                   | 1        | North Wall | Powder room, new Extension, second floor (new) |
-| WD - 25 A   | 1,000×1,000 | 1,000                                 | 1        | East Wall | Bedroom, old house (Installed) |
-| WD - 25 B   | 1,000×1,000 | 1,000                                 | 1        | East Wall | Bathroom, old house (Installed) |
-| WD - 26     | 3,600×1,550 | 0                                     | 1        | North Wall | Master Bedroom, old house, second floor (new) |
-| WD - 27     | 3,600×910   | 1,550                                 | 1        | North Wall | Master Bedroom, Old House, second floor (new) |
-| WD - 28     | 2,450×1,750 | 0                                     | 1        | East Wall | Master Bedroom, Old House, second floor (new) |
-| WD - 29     | 1,000×1,750 | 0                                     | 1        | East Wall | Master Closet, Old House, second floor (new) |
-| WD - 29 A   | 950×2,000   | 0                                     | 1        | East Wall | Living room, old house (new) |
+| Window Name | W x H Size | Area (m²) | Nominal Sill Height from the Floor | Status | Quantity | Location | Comment |
+|-------------|------------|-----------|---------------------------------------|--------|----------|----------|---------|
+| WD - 01 A   | 1,150×1,633 | 1.8749    | 22                                    | Installed | 1        | Living room, old house | South Wall |
+| WD - 01 B   | 1,150×1,633 | 1.8749    | 22                                    | Installed  | 1        | Living room, old house | South Wall |
+| WD - 02 A   | 1,150×2,384 | 2.7446    | 22                                    | Installed | 1        | Living room, old house | South Wall |
+| WD - 02 B   | 1,150×2,384 | 2.7446    | 22                                    | Installed  | 1        | Living room, old house | South Wall |
+| WD - 03     | 2,300×1,540 | 3.542     | 400                                   | Installed | 1        | Living room, old house | South Wall |
+| WD - 04     | 2,457×1,100 | 2.6957    | 900                                   | Installed | 1        | Living room, old house | West Wall |
+| WD - 05     | 1,200×1,100 | 1.32      | 900                                   | Installed | 1        | Kitchen, old house | West Wall |
+| WD - 06     | 3,100×2,000 | 6.2       | 0                                     | Installed | 1        | Kitchen, old house | East Wall |
+| WD - 07     | 3,315×1,990 | 6.6009    | 0                                     | Installed | 1        | Living room, old house | East Wall |
+| WD - 08     | 2,450×1,990 | 4.8704    | 0                                     | Installed | 1        | Bedroom 1, old house | East Wall |
+| WD - 09 A   | 2,000×2,000 | 4         | 1,245                                 | Installed | 3        | Bedroom 2, old house | West Wall |
+| WD - 09 B   | 2,000×2,000 | 4         | 1,050                                 | New | 1        | Living room, new Extension, second floor | South Wall |
+| WD - 10     | 2,000×868   | 1.736     | 3,050                                 | New | 1        | Staircase, new Extension, second floor | South Wall |
+| WD - 11     | 2,000×1,000 | 2         | 3,245                                 | New | 5        | Living room, new Extension, second floor | East Wall |
+| WD - 12     | 2,150×2,600 | 5.59      | 0                                     | New | 1        | Living room, new Extension, second floor | West Wall |
+| WD - 13     | 2,500×2,600 | 6.5       | 0                                     | New | 1        | Living room, new Extension, second floor | West Wall |
+| WD - 14     | 1,000×1,750 | 1.75      | 350                                   | New | 1        | Workshop/Storage, new Extension | West Wall |
+| WD - 15     | 1,000×1,000 | 1         | 1,100                                 | New | 5        | Garage, new Extension | West Wall |
+| WD - 16     | 1,000×2,600 | 2.6       | 0                                     | New | 3        | Living room, new Extension, second floor | North and West Wall |
+| WD - 17 A   | 1,000×1,546 | 1.546     | 2,600                                 | New | 1        | Living room, new Extension, second floor | North Wall |
+| WD - 17 B   | 1,000×911   | 0.911     | 2,600                                 | New | 1        | Guest Bedroom, new Extension, second floor | North Wall |
+| WD - 18 A   | 2,000×2,000 | 4         | 0                                     | New | 1        | Guest Bedroom, new Extension, second floor | North Wall |
+| WD - 19     | 2,000×1,193 | 2.386     | 1,800                                 | New | 1        | Guest Bedroom, new Extension, second floor | South Wall |
+| WD - 20     | 2,000×800   | 1.6       | 1,800                                 | New | 1        | Guest Bedroom, new Extension, second floor | East Wall |
+| WD - 21     | 1,750×2,000 | 3.5       | 0                                     | New | 1        | Hobby Room, new Extension | East Wall |
+| WD - 22A    | 600×1,000   | 0.6       | 1,000                                 | New | 1        | Master Bathroom, new Extension, second floor | East Wall |
+| WD - 22B    | 600×1,000   | 0.6       | 1,000                                 | New | 1        | Powder room, new Extension, second floor | East Wall |
+| WD - 23     | 1,000×1,191 | 1.191     | 1,550                                 | New | 1        | Master Bathroom, new Extension, second floor | North Wall |
+| WD - 24     | 1,000×750   | 0.75      | 800                                   | New | 1        | Powder room, new Extension, second floor | North Wall |
+| WD - 25 A   | 1,000×1,000 | 1         | 1,000                                 | Installed | 1        | Bedroom, old house | East Wall |
+| WD - 25 B   | 1,000×1,000 | 1         | 1,000                                 | Installed | 1        | Bathroom,
+
 
 
 # Insulation
