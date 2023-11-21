@@ -50,13 +50,13 @@ So currently we only have two bedrooms, so we are missing:
 
 
 # Drawings sent for approval
-|REV A|REV B|
-|---|---|
-|[Location on Site](https://github.com/skatun/klubben/blob/master/Extension/Approval/A10%20Situasjon_utomhus.pdf)||
-|[1 Floor](https://github.com/skatun/klubben/blob/master/Extension/Approval/A20-01%20Plan%201.%20Etasje.pdf)||
-|[2 Floor](https://github.com/skatun/klubben/blob/master/Extension/Approval/A20-02%20Plan%202.%20Etasje.pdf)||
-|[Section](https://github.com/skatun/klubben/blob/master/Extension/Approval/A30%20Snitt.pdf)||
-|[Fasade](https://github.com/skatun/klubben/blob/master/Extension/Approval/A40%20Fasader.pdf)||
+|Description|REV A|REV B|
+|---|---|---|
+|Location on Site|[A](https://github.com/skatun/klubben/blob/master/Extension/Approval/A10%20Situasjon_utomhus.pdf)|[B](https://github.com/skatun/klubben/blob/master/Extension/Approval/RevB/Situasjonsplan.pdf)|
+|1 Floor|[A](https://github.com/skatun/klubben/blob/master/Extension/Approval/A20-01%20Plan%201.%20Etasje.pdf)|[Page1](https://github.com/skatun/klubben/blob/master/Extension/Approval/RevB/Plantegninger.pdf)|
+|2 Floor|[A](https://github.com/skatun/klubben/blob/master/Extension/Approval/A20-02%20Plan%202.%20Etasje.pdf)|[Page 2](https://github.com/skatun/klubben/blob/master/Extension/Approval/RevB/Plantegninger.pdf)|
+|Section|[A](https://github.com/skatun/klubben/blob/master/Extension/Approval/A30%20Snitt.pdf)|[B](https://github.com/skatun/klubben/blob/master/Extension/Approval/RevB/Snitt.pdf)|
+|Fasade|[A](https://github.com/skatun/klubben/blob/master/Extension/Approval/A40%20Fasader.pdf)|[B](https://github.com/skatun/klubben/blob/master/Extension/Approval/RevB/Fasader.pdf)|
 
 # 3D models
 
