@@ -1,7 +1,7 @@
 # Windows
 We have installed new windows and the ones we have ordered can be seen [here](https://github.com/skatun/klubben/tree/master/house/Window). The pdf showing the windows are [here](https://github.com/skatun/klubben/blob/master/house/Window/windows.pdf)
 
-| Window Name | W x H Size | W/D Nominal Sill Height from the Floor | Quantity | Location| Comment |
+| Window Name | W x H Size | Nominal Sill Height from the Floor | Quantity | Location| Comment |
 |-------------|------------|---------------------------------------|----------|---------|----------|
 | WD - 01 A   | 1,150×1,633 | 22                                    | 1        | South Wall | Living room, old house (ordered) |
 | WD - 01 B   | 1,150×1,633 | 22                                    | 1        | South Wall | Living room, old house (ordered) |
@@ -46,7 +46,10 @@ I have done a quick calculation to see whatever using glava extreme(lambda 0.032
 
 ## Walls 
 Outer walls have 15cm + 5cm, except of washing room west wall, loft north wall that has just 15cm since this wall be internal wall in future/ removed
+
 Internal Ceiling is 20cm, external ceiling is 20cm+5cm+5cm in old part, new part is planned for 35cm, loft part where not strip ceiling is 20cm+5cm, loft part where will be roof lift is 20cm. In triangles there is 20cm, and in knee walls there are 15cm except where the doors are which are 0cm 
+
+Floor has 10cm isopor in the concrete ,hallway and bathroom is tiled directly on top of this. Bedrooms/washing room has 8mm silencio before the 10mm laminate, livingroom has 6mm depron and 8mm Silencio then its laminate as finishing layer
 
 # Energy generation
 Currently we have 20kwp with solar installed, the plan for the future is shown below.
