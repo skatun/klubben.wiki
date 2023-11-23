@@ -25,6 +25,8 @@ Dimension of railing
 
 [3D model v2](https://csstorageportal.azurewebsites.net/Compass3DModel/Compass3DModel/ad388e56-42cd-4f41-8ba3-271781e28c0b)
 
+[3D model v3](https://csstorageportal.azurewebsites.net/Compass3DModel/Compass3DModel/d272a10a-0008-403d-9848-381b7ff8c5e7)
+
 [3D viewer v1](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/LivingRoom/Stairs/3D/Norway%20reconstruction_stair_4steps.3ds)
 
 [3D viewer v2](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/LivingRoom/Stairs/3D/Norway%20reconstruction_stair_5steps.3ds)
