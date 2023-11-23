@@ -72,4 +72,7 @@ Quote are sent to:
 # Fireplace
 The current fireplace takes up a lot of space both physical and visual in the living room. The Chimney is leca chimney and its not ventilated, so a new modern ventilated steel pipe has been ordered as well as a hanging chimney. However the new chimeny needs support in the floor to carry the whole weight of the new fireplace. The ME ceiling was the one opted for this has a safety distance of 100mm
 
+#Floor
+The floor in the living room and kitchen is [Pergo](https://pro.pergo.no/nb-no/laminat/trondheim/l0361-06398_blonde-oa) blonde oak laminate with 15 yars warranty.
+
 
