@@ -36,7 +36,7 @@
 | 33     | **ELICA** | NIKOLATESLA LIBRA BL/F/83 | 80 cm induction cooktop with fan, Straight edge, Extraction capacity: 175-422 m³/h, Boost: 422 m³/h | 24995 |
 | 34     | **SAMSUNG** | NZ84T9747VK/UR | 80 cm induction cooktop with recirculating kitchen fan, Integrated design, Recirculating fan | 27490 |
 | 35     | **BORA** | PURE PURA | 4 cooking zones, Integrated fan, Suction power: 179-622 m³/h | 48999 |
-| 36     | **BORA** | X PURE PUXA | 80 cm induction cooktop with exhaust fan, Intuitive sControl controls
+| 36     | **BORA** | X PURE PUXA | 80 cm induction cooktop with exhaust fan, Intuitive sControl controls|63999|
 | 37     | **Siemens** | ED811FQ15E IQ500 | Platetopp med innebygd ventilator, 4 kokeplater/soner | 20499 |
 | 38     | **EICO** | NIKOLATESLA SWITCH BL/F/83 | Platetopp med innebygd ventilator, Resirkulasjon og Airmatic teknologi, 4 kokeplater/soner | 21999 |
 | 39     | **EICO** | NIKOLATESLA SWITCH BL/A/83 | Platetopp med innebygd ventilator, 4 kokeplater/soner, Stekesensor | 20999 |
