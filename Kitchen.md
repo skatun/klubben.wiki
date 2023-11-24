@@ -37,6 +37,14 @@
 | 34     | **SAMSUNG** | NZ84T9747VK/UR | 80 cm induction cooktop with recirculating kitchen fan, Integrated design, Recirculating fan | 27490 |
 | 35     | **BORA** | PURE PURA | 4 cooking zones, Integrated fan, Suction power: 179-622 m³/h | 48999 |
 | 36     | **BORA** | X PURE PUXA | 80 cm induction cooktop with exhaust fan, Intuitive sControl controls
+| 37     | **Siemens** | ED811FQ15E IQ500 | Platetopp med innebygd ventilator, 4 kokeplater/soner | 20499 |
+| 38     | **EICO** | NIKOLATESLA SWITCH BL/F/83 | Platetopp med innebygd ventilator, Resirkulasjon og Airmatic teknologi, 4 kokeplater/soner | 21999 |
+| 39     | **EICO** | NIKOLATESLA SWITCH BL/A/83 | Platetopp med innebygd ventilator, 4 kokeplater/soner, Stekesensor | 20999 |
+| 40     | **Witt** | Fusion 1SQW | Platetopp med innebygd ventilator, Fasett ramme, 4 kokeplater/soner | 23499 |
+| 41     | **Miele** | KMDA7634FLDFS | Platetopp med innebygd ventilator, Uten ramme, 4 kokeplater/soner | 34999 |
+| 42     | **Witt** | HHF78FS1R | Platetopp med innebygd ventilator, Fasett ramme, 4 kokeplater/soner | 19999 |
+| 43     | **Miele** | KMDA7272FLU Silence | Platetopp med innebygd ventilator, Svart ramme, 4 kokeplater/soner | 32999 |
+| 44     | **Miele** | KMDA7473FRU Silence | Platetopp med innebygd ventilator, Rustfritt stål ramme, 4 kokeplater/soner | 34999 |
 
 
 
