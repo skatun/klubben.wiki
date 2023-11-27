@@ -1,3 +1,16 @@
+
+# Offers
+| **Brand** | **Total** | **Cabinets** | **Appliances** | **Benchplate** |**Sink**|**Lights**|
+|Huseby|302145|167748|106333|28063||
+|IKEA|145947|74737|65695|2985||2530|
+|Kvik|344298|111877|116395|86996|23490||
+|Norema ||||||
+|Designa||||||
+
+
+
+
+
 # Oventop
 | **ID** | **Brand** | **Model** | **Features** | **Price (NOK)** |
 | ------ | --------- | --------- | ------------ | --------------- |
