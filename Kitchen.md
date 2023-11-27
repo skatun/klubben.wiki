@@ -1,5 +1,5 @@
-
 # Offers
+
 | **Brand** | **Total** | **Cabinets** | **Appliances** | **Benchplate** | **Sink** | **Lights** |
 |Huseby     |302145     |167748        |106333          |28063           |          |            |
 |IKEA       |145947     |74737         |65695           |2985            |          |2530        |
@@ -12,6 +12,7 @@
 
 
 # Oventop
+
 | **ID** | **Brand** | **Model** | **Features** | **Price (NOK)** |
 | ------ | --------- | --------- | ------------ | --------------- |
 | 1      | **Bosch** | PVQ895F25E | AutoOn, DirectSelect, CombiZone | 16995 |
