@@ -70,13 +70,14 @@ We've also planned for recreational features like a [kids playhouse](https://www
 
 ![Landscaping](https://github.com/skatun/klubben/blob/master/Pics/landscape.png)
 
-## Activities & Rooms
+## Rooms
 
 - [Bathroom](bathroom)
 - [Laundry Room](laundryroom)
 - [Bedroom](Bedroom)
 - [Living Room](LivingRoom)
-
+- [Kitchen](kitchen)
+- Master Bedroom
 ## Ideas
 
 Check out this inspiring [video](https://www.youtube.com/watch?v=1PlERvqk9nE) for some creative ideas!
