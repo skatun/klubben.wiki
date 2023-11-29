@@ -29,9 +29,9 @@ also it should fulfill todays [requirements](https://www.dibk.no/regelverk/byggt
 
 [3D model v3](https://csstorageportal.azurewebsites.net/Compass3DModel/Compass3DModel/d272a10a-0008-403d-9848-381b7ff8c5e7)
 
-[3D viewer v1](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/LivingRoom/Stairs/3D/Norway%20reconstruction_stair_4steps.3ds)
+[3D viewer v1 - 4 steps in turn](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/LivingRoom/Stairs/3D/Norway%20reconstruction_stair_4steps.3ds)
 
-[3D viewer v2](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/LivingRoom/Stairs/3D/Norway%20reconstruction_stair_5steps.3ds)
+[3D viewer v2 - 5 steps in turn](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/LivingRoom/Stairs/3D/Norway%20reconstruction_stair_5steps.3ds)
 ## Offers
 There are several companies on the market delivering stairs:
 
