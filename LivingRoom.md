@@ -20,6 +20,8 @@ Dimension of railing
 * Length 3225
 * Width from wall 1480mm
 
+also it should fulfill todays [requirements](https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/iii/12-14)
+
 ## 3D
 [3D model v1](https://csstorageportal.azurewebsites.net/Compass3DModel/Compass3DModel/dc9078cb-94ae-4a2e-99fb-b163fe8a92bf)
 
