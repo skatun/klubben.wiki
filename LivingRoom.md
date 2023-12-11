@@ -39,15 +39,15 @@ Quote are sent to:
 
 | Company                                 | Price             | Note              | Glass Thickness    | Material       | Assembly Cost | Shipping Cost | Measurements    |
 | --------------------------------------- | ----------------- | ----------------- | ------------------ | --------------- | ------------- | ------------- | --------------- |
-| [Faginnredning](https://faginnredning.no/)                        | 149750           |     Rolvsvåg              |                   |     glass 42000 | 21500          | INKL          |     INKL           |
+| [Faginnredning](https://faginnredning.no/)                        | 149750           |     Rolvsvåg              | 16.76mm                  |     glass 42000 | 21500          | INKL          |     INKL           |
 | [Vestlandstrappen](https://vestlandstrappen.no/)                        | 161125            |                   |                   |     Fingerskjøt eik            | 23500          | INKL          |     INKL           |
-| [Bergentrappedesign](https://bergentrappedesign.no/)             |  [196000](https://github.com/skatun/klubben/blob/master/LivingRoom/Stairs/Offers/Tilbud1515.pdf)                 |     Arna           | 12.76                 |     Helstav ask         |  15500             |            3000   |           1500     |
-| [Trappekompaniet](https://trappekompaniet.no) | 155990            |                   |                   |Helstav Ask                 | 27000         |               | 5000           |
+| [Bergentrappedesign](https://bergentrappedesign.no/)             |  [196000](https://github.com/skatun/klubben/blob/master/LivingRoom/Stairs/Offers/Tilbud1515.pdf)                 |     Arna           | 12.76mm                 |     Helstav ask         |  15500             |            3000   |           1500     |
+| [Trappekompaniet](https://trappekompaniet.no) | 155990            |                   |   16.76mm                |Helstav Ask                 | 27000         |               | 5000           |
 | ~~[Stryntrappa](https://www.stryntrappa.no)~~ | ~~[217475](https://github.com/skatun/klubben/blob/master/LivingRoom/Stairs/Offers/Tilbud426429_del5_v1.PDF)~~            |   ~~Stryn /Hagerup~~               |                   |                 | ~~24329~~         | ~~6285~~          | ~~2809~~           |
 | ~~BergenTømrar~~                            | ~~184739~~          | ~~EU production~~     |                   |                 |     ~~INKL~~          |       ~~INKL~~        |        ~~INKL~~        |
-| ~~[Trappespesialisten](www.trappespesialisten.no)~~ | ~~249313~~            |                   | ~~16.76~~             |                 |               |               |                |
-| ~~[Trappemakeren](http://www.trappemakeren.no/spesialtrapp-med-lagring-under/)~~| ~~Outside working area~~ |  ~~8+8mm~~           |                 |               |               |                |
-| [Stepsta](stepsta.se)                   | [133900](https://github.com/skatun/klubben/blob/master/LivingRoom/Stairs/Offers/2023-09-08.pdf)            | EU production     | 6                 |    Sverige             |               |               |  INKL              |
+| ~~[Trappespesialisten](www.trappespesialisten.no)~~ | ~~249313~~            |                   | ~~16.76mm~~             |                 |               |               |                |
+| ~~[Trappemakeren](http://www.trappemakeren.no/spesialtrapp-med-lagring-under/)~~| ~~Outside working area~~ |  ~~16.76mm~~           |                 |               |               |                |
+| [Stepsta](stepsta.se)                   | [133900](https://github.com/skatun/klubben/blob/master/LivingRoom/Stairs/Offers/2023-09-08.pdf)            | EU production     | 12.76mm                 |    Sverige             |               |               |  INKL              |
 | ~~[Sjølingstad](https://sjolingstadtrapp.no/)  (Lindesnes)~~                        | ~~[195179](https://github.com/skatun/klubben/blob/master/LivingRoom/Stairs/Offers/3771%20TILBUD%20ASK%20TRAPP%20UTEN%20MONTASJE.pdf)~~            |  ~~Lindesnes~~                 | ~~12~~               | ~~Ash Heltre~~      |               |               |                |
 
 
