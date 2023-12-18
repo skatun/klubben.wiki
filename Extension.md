@@ -20,6 +20,14 @@ So currently we only have two bedrooms, so we are missing:
 * tv room 
 * kids playroom
 
+# Drawings sent for approval
+|Description|REV A|REV B|
+|---|---|---|
+|Location on Site|[A](https://github.com/skatun/klubben/blob/master/Extension/Approval/RevA/A10%20Situasjon_utomhus.pdf)|[B](https://github.com/skatun/klubben/blob/master/Extension/Approval/RevB/Situasjonsplan.pdf)|
+|1 Floor|[A](https://github.com/skatun/klubben/blob/master/Extension/Approval/RevA/A20-01%20Plan%201.%20Etasje.pdf)|[Page1](https://github.com/skatun/klubben/blob/master/Extension/Approval/RevB/Plantegninger.pdf)|
+|2 Floor|[A](https://github.com/skatun/klubben/blob/master/Extension/Approval/RevA/A20-02%20Plan%202.%20Etasje.pdf)|[Page 2](https://github.com/skatun/klubben/blob/master/Extension/Approval/RevB/Plantegninger.pdf)|
+|Section|[A](https://github.com/skatun/klubben/blob/master/Extension/Approval/RevA/A30%20Snitt.pdf)|[B](https://github.com/skatun/klubben/blob/master/Extension/Approval/RevB/Snitt.pdf)|
+|Fasade|[A](https://github.com/skatun/klubben/blob/master/Extension/Approval/RevA/A40%20Fasader.pdf)|[B](https://github.com/skatun/klubben/blob/master/Extension/Approval/RevB/Fasader.pdf)|
 
 # Area's
 
@@ -49,14 +57,6 @@ So currently we only have two bedrooms, so we are missing:
 | Kjøkken          | 20 m²      | 0 m²       |
 
 
-# Drawings sent for approval
-|Description|REV A|REV B|
-|---|---|---|
-|Location on Site|[A](https://github.com/skatun/klubben/blob/master/Extension/Approval/RevA/A10%20Situasjon_utomhus.pdf)|[B](https://github.com/skatun/klubben/blob/master/Extension/Approval/RevB/Situasjonsplan.pdf)|
-|1 Floor|[A](https://github.com/skatun/klubben/blob/master/Extension/Approval/RevA/A20-01%20Plan%201.%20Etasje.pdf)|[Page1](https://github.com/skatun/klubben/blob/master/Extension/Approval/RevB/Plantegninger.pdf)|
-|2 Floor|[A](https://github.com/skatun/klubben/blob/master/Extension/Approval/RevA/A20-02%20Plan%202.%20Etasje.pdf)|[Page 2](https://github.com/skatun/klubben/blob/master/Extension/Approval/RevB/Plantegninger.pdf)|
-|Section|[A](https://github.com/skatun/klubben/blob/master/Extension/Approval/RevA/A30%20Snitt.pdf)|[B](https://github.com/skatun/klubben/blob/master/Extension/Approval/RevB/Snitt.pdf)|
-|Fasade|[A](https://github.com/skatun/klubben/blob/master/Extension/Approval/RevA/A40%20Fasader.pdf)|[B](https://github.com/skatun/klubben/blob/master/Extension/Approval/RevB/Fasader.pdf)|
 
 # 3D models
 
