@@ -1,4 +1,27 @@
-# Offers
+# Introduction
+
+Our kitchen solutions encompass a diverse range of offerings, featuring leading brands such as Huseby, IKEA, Kvik, Norema(Power), and Designa. This comprehensive collection includes cabinetry, appliances, benchplates, sinks, and lighting fixtures, providing us with a wide array of options to enhance our kitchen space.
+
+# Sketches
+
+![Sketch 1](https://github.com/skatun/klubben/raw/master/Kitchen/Sketches/image001.png)
+*Caption: Description of Sketch 1.*
+
+![Sketch 2](https://github.com/skatun/klubben/raw/master/Kitchen/Sketches/image002.png)
+*Caption: Description of Sketch 2.*
+
+![Sketch 3](https://github.com/skatun/klubben/raw/master/Kitchen/Sketches/image003.png)
+
+![Sketch 4](https://github.com/skatun/klubben/raw/master/Kitchen/Sketches/image004.png)
+
+![Sketch 5](https://github.com/skatun/klubben/raw/master/Kitchen/Sketches/image005.png)
+
+[Repeat the above pattern for each sketch, updating the image links and captions accordingly.]
+
+## Offers Table
+
+The following table presents an overview of key offerings from different brands:
+
 
 | **Brand** | **Total** | **Cabinets** | **Appliances** | **Benchplate** | **Sink** | **Lights** |
 |-----------|-----------|--------------|-----------------|-----------------|---------|-----------|
@@ -9,11 +32,8 @@
 | Designa   | -         | -            | -               | -               | -       | -         |
 
 
+## Oventop Table
 
-
-
-
-# Oventop
 
 | **ID** | **Brand** | **Model** | **Features** | **Price (NOK)** |
 | ------ | --------- | --------- | ------------ | --------------- |
