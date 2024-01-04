@@ -2,13 +2,16 @@
 
 Our kitchen solutions encompass a diverse range of offerings, featuring leading brands such as Huseby, IKEA, Kvik, Norema(Power), and Designa. This comprehensive collection includes cabinetry, appliances, benchplates, sinks, and lighting fixtures, providing us with a wide array of options to enhance our kitchen space.
 
+The layout of the kitchen can bee seen in this [PDF](https://github.com/skatun/klubben/raw/master/Kitchen/Norway reconstruction_2024 01 03_kitchen option.pdf)
+
 # Sketches
 
 ![Sketch 1](https://github.com/skatun/klubben/raw/master/Kitchen/Sketches/image001.png)
-*Caption: Description of Sketch 1.*
+
+*Caption: Rough layout of the kitchen.*
 
 ![Sketch 2](https://github.com/skatun/klubben/raw/master/Kitchen/Sketches/image002.png)
-*Caption: Description of Sketch 2.*
+
 
 ![Sketch 3](https://github.com/skatun/klubben/raw/master/Kitchen/Sketches/image003.png)
 
@@ -16,20 +19,28 @@ Our kitchen solutions encompass a diverse range of offerings, featuring leading 
 
 ![Sketch 5](https://github.com/skatun/klubben/raw/master/Kitchen/Sketches/image005.png)
 
-[Repeat the above pattern for each sketch, updating the image links and captions accordingly.]
+
 
 ## Offers Table
 
 The following table presents an overview of key offerings from different brands:
 
 
-| **Brand** | **Total** | **Cabinets** | **Appliances** | **Benchplate** | **Sink** | **Lights** |
+| **Brand** | **Total** | **Cabinets** | **Appliances**  | **Benchplate**  | **Sink** | **Lights** | 
 |-----------|-----------|--------------|-----------------|-----------------|---------|-----------|
-| Huseby    | 302145    | 167748       | 106333/122000   | 28063/77800     | 18000       | -         |
+| Huseby    | 302145    | 167748       | 106333/122000   | 28063/77800     | 18000   | -         |
 | IKEA      | 145947    | 74737        | 65695           | 2985            | -       | 2530      |
 | Kvik      | 344298    | 111877       | 116395          | 86996           | 23490   | -         |
 | Norema    | -         | 81306        | -               | 90382           | 8998    | -         |
 | Designa   | -         | -            | -               | -               | -       | -         |
+
+
+
+## Appliances
+It always a discussion what kinfd of appliances to get,
+
+### Dishwasher
+We wanted a dishwasher where the lower basket comes up, this is patened by the AEG concern as comfort lift. Also wifi for the dishwasher is not really a need, so in the end we got this demo dishwasher Electrolux Oppvaskmaskin EEC87315L
 
 
 ## Oventop Table
