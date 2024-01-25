@@ -10,6 +10,45 @@ August we spent crazy amount of hours putting up the strip ceiling.
 October we finally got rid of the old fusebox and in november we instaleld the new water conncetion box.
 
 December we spent the time finishing the whiskey room, and getting the floor in.
+
+![Image 1](https://github.com/skatun/klubben/raw/master/Pics/2023/20230929_101627.jpg)
+![Image 2](https://github.com/skatun/klubben/raw/master/Pics/2023/20230930_211406.jpg)
+![Image 3](https://github.com/skatun/klubben/raw/master/Pics/2023/20231012_173916.jpg)
+![Image 4](https://github.com/skatun/klubben/raw/master/Pics/2023/20231021_172950.jpg)
+![Image 5](https://github.com/skatun/klubben/raw/master/Pics/2023/20231026_203353.jpg)
+![Image 6](https://github.com/skatun/klubben/raw/master/Pics/2023/20231121_220325.jpg)
+![Image 7](https://github.com/skatun/klubben/raw/master/Pics/2023/20231125_110156.jpg)
+![Image 8](https://github.com/skatun/klubben/raw/master/Pics/2023/20231212_225522.jpg)
+![Image 9](https://github.com/skatun/klubben/raw/master/Pics/2023/IMG-20230106-WA0007.jpg)
+![Image 10](https://github.com/skatun/klubben/raw/master/Pics/2023/IMG-20230118-WA0001.jpeg)
+![Image 11](https://github.com/skatun/klubben/raw/master/Pics/2023/IMG_20230622_214921.jpg)
+![Image 12](https://github.com/skatun/klubben/raw/master/Pics/2023/IMG_20230810_194315.jpg)
+![Image 13](https://github.com/skatun/klubben/raw/master/Pics/2023/IMG_20230816_164925.jpg)
+![Image 14](https://github.com/skatun/klubben/raw/master/Pics/2023/IMG_20230816_165117.jpg)
+![Image 15](https://github.com/skatun/klubben/raw/master/Pics/2023/IMG_20230817_190340.jpg)
+![Image 16](https://github.com/skatun/klubben/raw/master/Pics/2023/IMG_20230819_172226.jpg)
+![Image 17](https://github.com/skatun/klubben/raw/master/Pics/2023/IMG_20230915_083015.jpg)
+![Image 18](https://github.com/skatun/klubben/raw/master/Pics/2023/IMG_20230917_111018.jpg)
+![Image 19](https://github.com/skatun/klubben/raw/master/Pics/2023/IMG_20230922_171810.jpg)
+![Image 20](https://github.com/skatun/klubben/raw/master/Pics/2023/IMG_20230923_091009.jpg)
+![Image 21](https://github.com/skatun/klubben/raw/master/Pics/2023/PXL_20221129_132923326.MP)
+![Image 22](https://github.com/skatun/klubben/raw/master/Pics/2023/PXL_20221129_132923326.MP.jpg)
+![Image 23](https://github.com/skatun/klubben/raw/master/Pics/2023/PXL_20230105_092507360.NIGHT.jpg)
+![Image 24](https://github.com/skatun/klubben/raw/master/Pics/2023/PXL_20230128_154558087.MP)
+![Image 25](https://github.com/skatun/klubben/raw/master/Pics/2023/PXL_20230128_154558087.MP.jpg)
+![Image 26](https://github.com/skatun/klubben/raw/master/Pics/2023/PXL_20230221_170814840.jpg)
+![Image 27](https://github.com/skatun/klubben/raw/master/Pics/2023/PXL_20230314_103352619.jpg)
+![Image 28](https://github.com/skatun/klubben/raw/master/Pics/2023/PXL_20230320_121519491.jpg)
+![Image 29](https://github.com/skatun/klubben/raw/master/Pics/2023/PXL_20230325_104701226.jpg)
+![Image 30](https://github.com/skatun/klubben/raw/master/Pics/2023/PXL_20230326_110300058.MP)
+![Image 31](https://github.com/skatun/klubben/raw/master/Pics/2023/PXL_20230326_110300058.MP.jpg)
+![Image 32](https://github.com/skatun/klubben/raw/master/Pics/2023/PXL_20230422_171055926.jpg)
+![Image 33](https://github.com/skatun/klubben/raw/master/Pics/2023/PXL_20230506_113408349.jpg)
+![Image 34](https://github.com/skatun/klubben/raw/master/Pics/2023/PXL_20230506_145219882.MP)
+![Image 35](https://github.com/skatun/klubben/raw/master/Pics/2023/PXL_20230506_145219882.MP.jpg)
+![Image 36](https://github.com/skatun/klubben/raw/master/Pics/2023/PXL_20230518_082823120.MP)
+![Image 37](https://github.com/skatun/klubben/raw/master/Pics/2023/PXL_20230518_082823120.MP.jpg)
+
 # 2022
 # 2021
 # 2020
