@@ -7,24 +7,28 @@ Just back from holidays we got our new pipeline and massive electrical cable in 
 
 August we spent crazy amount of hours putting up the strip ceiling. 
 
+September we installedd the solar panels
+![Image 1](https://github.com/skatun/klubben/raw/master/Pics/2023/20230929_101627.jpg)
+
 October we finally got rid of the old fusebox as seen below
 ![Image 25](https://github.com/skatun/klubben/raw/master/Pics/2023/PXL_20230128_154558087.MP.jpg)
 ![Image 26](https://github.com/skatun/klubben/raw/master/Pics/2023/PXL_20230221_170814840.jpg)
 ![Image 27](https://github.com/skatun/klubben/raw/master/Pics/2023/PXL_20230314_103352619.jpg)
 ![Image 28](https://github.com/skatun/klubben/raw/master/Pics/2023/PXL_20230320_121519491.jpg)
 ![Image 29](https://github.com/skatun/klubben/raw/master/Pics/2023/PXL_20230325_104701226.jpg)
-![Image 30](https://github.com/skatun/klubben/raw/master/Pics/2023/PXL_20230326_110300058.MP)
+![Image 2](https://github.com/skatun/klubben/raw/master/Pics/2023/20230930_211406.jpg)
+
 
 In november we installed the new water conncetion box.
-![Image 2](https://github.com/skatun/klubben/raw/master/Pics/2023/20230930_211406.jpg)
-![Image 3](https://github.com/skatun/klubben/raw/master/Pics/2023/20231012_173916.jpg)
 
+![Image 3](https://github.com/skatun/klubben/raw/master/Pics/2023/20231012_173916.jpg)
+![Image 5](https://github.com/skatun/klubben/raw/master/Pics/2023/20231026_203353.jpg)
 December we spent the time finishing the whiskey room, and getting the floor in.
 
 ![Image 1](https://github.com/skatun/klubben/raw/master/Pics/2023/20230929_101627.jpg)
 
 ![Image 4](https://github.com/skatun/klubben/raw/master/Pics/2023/20231021_172950.jpg)
-![Image 5](https://github.com/skatun/klubben/raw/master/Pics/2023/20231026_203353.jpg)
+
 ![Image 6](https://github.com/skatun/klubben/raw/master/Pics/2023/20231121_220325.jpg)
 ![Image 7](https://github.com/skatun/klubben/raw/master/Pics/2023/20231125_110156.jpg)
 ![Image 8](https://github.com/skatun/klubben/raw/master/Pics/2023/20231212_225522.jpg)
