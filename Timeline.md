@@ -1,10 +1,23 @@
 
 # 2024
 # 2023
-As usual we started of the year by putting in windows. The bay window was the first one, here Leif Otto crane it in place for us, Olav Dalland helped with the strutural bit and Thorgeir Skutlaberg did the insulation and the cladding. We then moved on to the triangualr windows on the south wall, here we used Sigurd Gjuvsland scarfolding. In march Darek came back with a friend and removed all the old insulation, reinsulated the ceiling and membrane under guidance from Olav Dalland. We also sheetrocked the whole south wall. In june we got over kitchen window in just in time for the summer break. 
+As usual we started of the year by putting in windows. The bay window was the first one, here Leif Otto crane it in place for us, Olav Dalland helped with the strutural bit and Thorgeir Skutlaberg did the insulation and the cladding. We then moved on to the triangualr windows on the south wall, here we used Sigurd Gjuvsland scarfolding. 
+![Image 2](https://github.com/skatun/klubben/raw/master/Pics/2023/20230930_211406.jpg)
+
+
+In march Darek came back with a friend and removed all the old insulation, reinsulated the ceiling and membrane under guidance from Olav Dalland. We also sheetrocked the whole south wall. 
+![Image 11](https://github.com/skatun/klubben/raw/master/Pics/2023/IMG_20230622_214921.jpg)
+![Image 27](https://github.com/skatun/klubben/raw/master/Pics/2023/PXL_20230314_103352619.jpg)
+![Image 28](https://github.com/skatun/klubben/raw/master/Pics/2023/PXL_20230320_121519491.jpg)
+![Image 29](https://github.com/skatun/klubben/raw/master/Pics/2023/PXL_20230325_104701226.jpg)
+
+In may we fixed the old dangerous pier, got the welding sticks out and did it properly. We got some help from our german visitors. WE now have a nice fishing and swimming dock. We also got the winch attached to the crane, instead of having it through several pulleys at the dock.
+![Image 18](https://github.com/skatun/klubben/raw/master/Pics/2023/IMG_20230917_111018.jpg)
+![Image 25](https://github.com/skatun/klubben/raw/master/Pics/2023/PXL_20230128_154558087.MP.jpg)
+
+In june we got over kitchen window in just in time for the summer break. 
 
 Just back from holidays we got our new pipeline and massive electrical cable in place.
-![Image 11](https://github.com/skatun/klubben/raw/master/Pics/2023/IMG_20230622_214921.jpg)
 ![Image 12](https://github.com/skatun/klubben/raw/master/Pics/2023/IMG_20230810_194315.jpg)
 ![Image 13](https://github.com/skatun/klubben/raw/master/Pics/2023/IMG_20230816_164925.jpg)
 ![Image 14](https://github.com/skatun/klubben/raw/master/Pics/2023/IMG_20230816_165117.jpg)
@@ -14,29 +27,26 @@ August we spent crazy amount of hours putting up the strip ceiling.
 ![Image 15](https://github.com/skatun/klubben/raw/master/Pics/2023/IMG_20230817_190340.jpg)
 ![Image 16](https://github.com/skatun/klubben/raw/master/Pics/2023/IMG_20230819_172226.jpg)
 ![Image 17](https://github.com/skatun/klubben/raw/master/Pics/2023/IMG_20230915_083015.jpg)
-![Image 18](https://github.com/skatun/klubben/raw/master/Pics/2023/IMG_20230917_111018.jpg)
-![Image 19](https://github.com/skatun/klubben/raw/master/Pics/2023/IMG_20230922_171810.jpg)
-![Image 20](https://github.com/skatun/klubben/raw/master/Pics/2023/IMG_20230923_091009.jpg)
+
+
 
 September we installed the solar panels, after months of planning. Luckily we had enough space in fusebox and an empty pipe goig out to the future extension.
 ![Image 1](https://github.com/skatun/klubben/raw/master/Pics/2023/20230929_101627.jpg)
 
 October we finally got rid of the old fusebox as seen below
-![Image 25](https://github.com/skatun/klubben/raw/master/Pics/2023/PXL_20230128_154558087.MP.jpg)
+![Image 19](https://github.com/skatun/klubben/raw/master/Pics/2023/IMG_20230922_171810.jpg)
+![Image 20](https://github.com/skatun/klubben/raw/master/Pics/2023/IMG_20230923_091009.jpg)
 ![Image 26](https://github.com/skatun/klubben/raw/master/Pics/2023/PXL_20230221_170814840.jpg)
-![Image 27](https://github.com/skatun/klubben/raw/master/Pics/2023/PXL_20230314_103352619.jpg)
-![Image 28](https://github.com/skatun/klubben/raw/master/Pics/2023/PXL_20230320_121519491.jpg)
-![Image 29](https://github.com/skatun/klubben/raw/master/Pics/2023/PXL_20230325_104701226.jpg)
-![Image 2](https://github.com/skatun/klubben/raw/master/Pics/2023/20230930_211406.jpg)
+
+
 
 
 In november we installed the new water conncetion box.
 
 ![Image 3](https://github.com/skatun/klubben/raw/master/Pics/2023/20231012_173916.jpg)
 ![Image 5](https://github.com/skatun/klubben/raw/master/Pics/2023/20231026_203353.jpg)
-December we spent the time finishing the whiskey room, and getting the floor in.
 
-![Image 1](https://github.com/skatun/klubben/raw/master/Pics/2023/20230929_101627.jpg)
+December we spent the time finishing the whiskey room, and getting the floor in.
 
 ![Image 4](https://github.com/skatun/klubben/raw/master/Pics/2023/20231021_172950.jpg)
 
