@@ -1,5 +1,7 @@
 
 # 2024
+The year started of with guest from germany, they brought us 40m with special led strip, aluminium profile ultra slim with smokey cover and corresponding cable, we will install this at the same time as we bring the scarfoulding back. Vladimir is carpenter, and he helped us doing all the stairs measurments and planning. In january we spent the time getting some smart home switches up running, we cleasned up upstairs, started sparkling the guest buedroom, finished the enova enrgy grading, organized the bill for Enova and got offer for the roof lift.
+   
 # 2023
 As usual we started of the year by putting in windows. The bay window was the first one, here Leif Otto crane it in place for us, Olav Dalland helped with the strutural bit and Thorgeir Skutlaberg did the insulation and the cladding. We then moved on to the triangualr windows on the south wall, here we used Sigurd Gjuvsland scarfolding. 
 
@@ -49,18 +51,13 @@ October we finally got rid of the old fusebox as seen below
 ![Image 19](https://github.com/skatun/klubben/raw/master/Pics/2023/IMG_20230922_171810.jpg)
 ![Image 20](https://github.com/skatun/klubben/raw/master/Pics/2023/IMG_20230923_091009.jpg)
 
-
-
-
-
-
-In november we installed the new water conncetion box.
+In november we installed the new water conncetion box. After this was done we could finally get rid of the water inlet in middle of the living room and we could then sheetrock the kitchen wall and we started sparkling. We got this fancy in ceiling ledstrip installed as well
 
 ![Image 3](https://github.com/skatun/klubben/raw/master/Pics/2023/20231012_173916.jpg)
 ![Image 4](https://github.com/skatun/klubben/raw/master/Pics/2023/20231021_172950.jpg)
 
 
-December we spent the time finishing the whiskey room, and getting the floor in.
+December we spent the time finishing the whiskey room, and getting the floor in and painted the kitchen walls just in time for the Xmas party!.
 ![Image 5](https://github.com/skatun/klubben/raw/master/Pics/2023/20231026_203353.jpg)
 ![Image 6](https://github.com/skatun/klubben/raw/master/Pics/2023/20231121_220325.jpg)
 ![Image 7](https://github.com/skatun/klubben/raw/master/Pics/2023/20231125_110156.jpg)
@@ -70,7 +67,7 @@ December we spent the time finishing the whiskey room, and getting the floor in.
 # 2022
 # 2021
 # 2020
-Our firstborn were due in april, and hence i needed to leave for Germany by beginning of March. Before Arianna was born we wanted to have a proper bathroom in place. So we got help from our friend Darek to tile the bathroom and the hallway. Before he could do so we needed to remove some walls.
+Our firstborn were due in april, and hence I needed to leave for Germany by beginning of March. Before Arianna was born we wanted to have a proper bathroom in place. So we got help from our friend Darek to tile the bathroom and the hallway. Before he could do so we needed to remove some walls.
 # 2019
 1 of october we bought the place and the remaining of the year went to clean and throw away stuff since we bought it @current state. And some initial planning started.
 
