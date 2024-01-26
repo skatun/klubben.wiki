@@ -67,17 +67,6 @@ December we spent the time finishing the whiskey room, and getting the floor in.
 ![Image 8](https://github.com/skatun/klubben/raw/master/Pics/2023/20231212_225522.jpg)
 
 
-
-
-![Image 22](https://github.com/skatun/klubben/raw/master/Pics/2023/PXL_20221129_132923326.MP.jpg)
-
-
-
-
-
-
-
-
 # 2022
 # 2021
 # 2020
