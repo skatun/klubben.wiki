@@ -1,3 +1,19 @@
+# Plan
+| Month    | Inside                                    | Outside                                      |
+|----------|-------------------------------------------|----------------------------------------------|
+| January  | Dishwasher and dining table              |                                              |
+| February | Installed dimmers, working on permit     |                                              |
+| March    |                                           | Installed street lights, firewood           |
+| April    | Sparkling sheetrock upstairs             | Installed stairs                            |
+| May      | Paint upstairs, floor upstairs           | Build deck, install solar panels            |
+| June     | Glass railing                             | Fix floating dock, mooring buoy             |
+| July     | Floor upstairs                            | Install bathing ladder, dock skirt          |
+| August   | Install stairs                            | Extend terrace                              |
+| September| Fix garage                                |                                              |
+| October  |                                           |                                              |
+| November |                                           |                                              |
+| December |                                           |                                              |
+
 
 # 2024
 The year started of with guest from germany, they brought us 40m with special led strip, aluminium profile ultra slim with smokey cover and corresponding cable, we will install this at the same time as we bring the scarfoulding back. Vladimir is carpenter, and he helped us doing all the stairs measurments and planning. In january we spent the time getting some smart home switches up running, we cleasned up upstairs, started sparkling the guest buedroom, finished the enova enrgy grading, organized the bill for Enova and got offer for the roof lift.
