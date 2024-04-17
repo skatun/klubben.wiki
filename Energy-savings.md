@@ -48,7 +48,7 @@ Internal Ceiling is 20cm, external ceiling is 20cm+5cm+5cm in old part, new part
 Floor has 10cm isopor in the concrete ,hallway and bathroom is tiled directly on top of this. Bedrooms/washing room has 8mm silencio before the 10mm laminate, livingroom has 6mm depron and 8mm Silencio then its laminate as finishing layer
 
 # Energy generation
-Currently we have 20kwp with solar installed, the plan for the future is shown below.
+Currently we have 20kwp with solar installed, the plan for the future is shown below. The panels are 410kwp and are of size of 1134*1722mm+-2mm
 [Energyplan](https://github.com/skatun/klubben/blob/master/Electrical/net%20scheme.pdf)
 
 # Weather
