@@ -1,18 +1,18 @@
 # Plan
 | Month    | Inside                                    | Outside                                      |
 |----------|-------------------------------------------|----------------------------------------------|
-| January  | Dishwasher and dining table              |                                              |
-| February | Installed dimmers, working on permit     |                                              |
-| March    |                                           | Installed street lights, firewood           |
-| April    | Sparkling sheetrock upstairs             | Installed stairs                            |
-| May      | Paint upstairs, floor upstairs           | Build deck, install solar panels            |
-| June     | Glass railing                             | Fix floating dock, mooring buoy             |
-| July     | Floor upstairs                            | Install bathing ladder, dock skirt          |
-| August   | Install stairs                            | Extend terrace                              |
-| September| Fix garage                                |                                              |
-| October  |                                           |                                              |
-| November |                                           |                                              |
-| December |                                           |                                              |
+| January  | Dishwasher and dining table               |                                              |
+| February | Installed dimmers, working on permit      |                                              |
+| March    |                                           | Installed street lights, firewood            |
+| April    | Sparkling sheetrock upstairs              | Installed stairs                             |
+| May      | Paint upstairs, floor upstairs            | Build deck, install solar panels             |
+| June     | Glass railing                             | Fix floating dock, mooring buoy              |
+| July     | Floor upstairs                            | Install bathing ladder, dock skirt           |
+| August   | Install stairs                            | Prepare rooflift                             |
+| September| Fix garage                                | Rooflift                                     |
+| October  | Insulation master bedroom                 | Cladding                                     |
+| November | Electrical masterbedroom                  | Outdoor lights                               |
+| December | Sheetrock masterbedroom                   |                                              |
 
 
 # 2024
