@@ -16,7 +16,11 @@
 
 
 # 2024
-The year started of with guest from germany, they brought us 40m with special led strip, aluminium profile ultra slim with smokey cover and corresponding cable, we will install this at the same time as we bring the scarfoulding back. Vladimir is carpenter, and he helped us doing all the stairs measurments and planning. In january we spent the time getting some smart home switches up running, we cleasned up upstairs, started sparkling the guest buedroom, finished the enova enrgy grading, organized the bill for Enova and got offer for the roof lift.
+The year started of with guest from Germany, they brought us 40m with special led strip, aluminium profile ultra slim with smokey cover and corresponding cable, we will install this at the same time as we bring the scarfoulding back. Vladimir is carpenter, and he helped us doing all the stairs measurments and planning. They also brought in some wall brackets for PE tube for the water pipe. In january we spent the time getting some smart home switches up running, we cleaned up upstairs(or rather shuffled stuff around), started sparkling the guest buedroom, finished the enova enrgy grading(link), organized the bill for Enova(link) and got offer for the roof lift(link).
+
+In march we went to Bilbao to get some streets light, they are now finally installed after some final adjustment to the 3D printed adpater, we also got the outlets to work. This has neen proven to be very useful when you want to charge your EV and the parking spot is taken for some reason. In April we made a staircase/flowerbed to cover the cables for the future, it makes the whole entrance area look better and the lawn has become more accesible as well as the robot lawn mower does not need to worry about driving off the cliff. Together with this we also drove in 15 tractor loads with soil and rocks, we made two stone walls. This has now helped us extend the lawn and the lawn mower can drive in zone A,B,C and E.
+
+In may we spent the time getting up the solar panels, 23 panels in total, however this is just the start. We also cut back a lot on the bushes so that the whole entrance area looks better and should also make it easier to move the bushes in future.
    
 # 2023
 As usual we started of the year by putting in windows. The bay window was the first one, here Leif Otto crane it in place for us, Olav Dalland helped with the strutural bit and Thorgeir Skutlaberg did the insulation and the cladding. We then moved on to the triangualr windows on the south wall, here we used Sigurd Gjuvsland scarfolding. 
