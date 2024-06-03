@@ -21,12 +21,13 @@ The year started of with guest from Germany, they brought us 40m with special le
 In february we got the new sofa in, fianlly after a year we have a sofa aagian, however the kids love to use it as a trampoline to Yulia's big frustration.. We tried spraying it with anti cat smell, however it seems like that spray more like the opposite. However the cat seems to not pay any interest in the sofa any more which is a good thing. At least when we see her.
 
 In march we went to Bilbao to get some streets light, they are now finally installed after some final adjustment to the 3D printed adpater, we also got the outlets to work. 
-
 ![PXL_20240521_211207492.jpg](https://github.com/skatun/klubben/raw/master/Pics/2024/PXL_20240521_211207492.jpg)
-![PXL_20240508_052042500.MP.jpg](https://github.com/skatun/klubben/raw/master/Pics/2024/PXL_20240508_052042500.MP.jpg)
-This has neen proven to be very useful when you want to charge your EV and the parking spot is taken for some reason. In April we made a staircase/flowerbed to cover the cables for the future, it makes the whole entrance area look better and the lawn has become more accesible as well as the robot lawn mower does not need to worry about driving off the cliff. 
-
 ![PXL_20240317_102237990.jpg](https://github.com/skatun/klubben/raw/master/Pics/2024/PXL_20240317_102237990.jpg)
+
+This has neen proven to be very useful when you want to charge your EV and the parking spot is taken for some reason. 
+
+In April we made a staircase/flowerbed to cover the cables for the future, it makes the whole entrance area look better and the lawn has become more accesible as well as the robot lawn mower does not need to worry about driving off the cliff. 
+![PXL_20240508_052042500.MP.jpg](https://github.com/skatun/klubben/raw/master/Pics/2024/PXL_20240508_052042500.MP.jpg)
 ![PXL_20240508_052032687.jpg](https://github.com/skatun/klubben/raw/master/Pics/2024/PXL_20240508_052032687.jpg)
 Together with this we also drove in 15 tractor loads with soil and rocks, we made two stone walls. This has now helped us extend the lawn and the lawn mower can drive in zone A,B,C and E.
 
