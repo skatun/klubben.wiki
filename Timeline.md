@@ -1,10 +1,10 @@
-# Plan
+# Plan for 2024
 | Month    | Inside                                    | Outside                                      |
 |----------|-------------------------------------------|----------------------------------------------|
 | January  | Dishwasher and dining table               |                                              |
-| February | Installed dimmers, working on permit      |                                              |
-| March    |                                           | Installed street lights, firewood            |
-| April    | Sparkling sheetrock upstairs              | Installed stairs                             |
+| February | Installing dimmers, working on permit      |                                              |
+| March    |                                           | Installing street lights, firewood            |
+| April    | Sparkling sheetrock upstairs              | Installing stairs                             |
 | May      | Paint upstairs, floor upstairs            | Build deck, install solar panels             |
 | June     | Glass railing                             | Fix floating dock, mooring buoy              |
 | July     | Floor upstairs                            | Install bathing ladder, dock skirt           |
@@ -14,24 +14,26 @@
 | November | Electrical masterbedroom                  | Outdoor lights                               |
 | December | Sheetrock masterbedroom                   |                                              |
 
-
+We are on schedule so far, more or less, like a week behind.
 # 2024
 The year started of with guest from Germany, they brought us 40m with special led strip, aluminium profile ultra slim with smokey cover and corresponding cable, we will install this at the same time as we bring the scarfoulding back. Vladimir is carpenter, and he helped us doing all the stairs measurments and planning. They also brought in some wall brackets for PE tube for the water pipe. In january we spent the time getting some smart home switches up running, we cleaned up upstairs(or rather shuffled stuff around), started sparkling the guest buedroom, finished the enova enrgy grading(link), organized the bill for Enova(link) and got offer for the roof lift(link).
 
 In february we got the new sofa in, fianlly after a year we have a sofa aagian, however the kids love to use it as a trampoline to Yulia's big frustration.. We tried spraying it with anti cat smell, however it seems like that spray more like the opposite. However the cat seems to not pay any interest in the sofa any more which is a good thing. At least when we see her.
 
 In march we went to Bilbao to get some streets light, they are now finally installed after some final adjustment to the 3D printed adpater, we also got the outlets to work. 
-![PXL_20240526_125225561.jpg](https://github.com/skatun/klubben/raw/master/Pics/2024/PXL_20240526_125225561.jpg)
 ![PXL_20240528_051611151.jpg](https://github.com/skatun/klubben/raw/master/Pics/2024/PXL_20240528_051611151.jpg)
-
+![PXL_20240521_211207492.jpg](https://github.com/skatun/klubben/raw/master/Pics/2024/PXL_20240521_211207492.jpg)
 This has neen proven to be very useful when you want to charge your EV and the parking spot is taken for some reason. In April we made a staircase/flowerbed to cover the cables for the future, it makes the whole entrance area look better and the lawn has become more accesible as well as the robot lawn mower does not need to worry about driving off the cliff. 
 ![PXL_20240317_102237990.jpg](https://github.com/skatun/klubben/raw/master/Pics/2024/PXL_20240317_102237990.jpg)
 ![PXL_20240508_052032687.jpg](https://github.com/skatun/klubben/raw/master/Pics/2024/PXL_20240508_052032687.jpg)
 Together with this we also drove in 15 tractor loads with soil and rocks, we made two stone walls. This has now helped us extend the lawn and the lawn mower can drive in zone A,B,C and E.
 
 In may we spent the time getting up the solar panels, 23 panels in total, however this is just the start.
+![PXL_20240526_125225561.jpg](https://github.com/skatun/klubben/raw/master/Pics/2024/PXL_20240526_125225561.jpg)
+
+We also started to build the new deck that will double up as a bike garage aswell to take some of the load of the overfilled garage.
 ![PXL_20240508_052042500.MP.jpg](https://github.com/skatun/klubben/raw/master/Pics/2024/PXL_20240508_052042500.MP.jpg)
-![PXL_20240521_211207492.jpg](https://github.com/skatun/klubben/raw/master/Pics/2024/PXL_20240521_211207492.jpg)
+
 
 We also cut back a lot on the bushes so that the whole entrance area looks better and should also make it easier to move the bushes in future.
 
