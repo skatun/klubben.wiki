@@ -1,7 +1,17 @@
+# Introduction
+So this is the page where we keep all the details about the extension, we will try to keep it updated as we work on it, for the blog on the progress head over to [timeline](../timeline). 
+
+We will start with some  screenshots from 3d model above, however its recommended to look at the 3D model because that is always up to date(Can be rotated in browser.)
+
+![creo](https://github.com/skatun/klubben/blob/master/Extension/Sketches/layout.png)
+![creo](https://github.com/skatun/klubben/blob/master/Extension/Sketches/layout2.png)
+![creo](https://github.com/skatun/klubben/blob/master/Extension/Sketches/layout3.png)
+
+
 # Constraints
 * Limited budget
 * Max height over terain is 7.5m but we can maybe be allowed to do 8.5m
-* Max BYA is 8% i.e 280 sqm
+* Max BYA is 8% i.e 280 sqm (This was wrong, so a dispension where needed)
 * The main beam should be preservered, otherwise it will be really expensive
 * In old/excisting part the two bedrooms, bathroom and partly the hallway(changes to entrance door area is fine) should not be touched. Livingroom the floor should not be touched, as well as east wall. Rest can be touched in any way.
 
@@ -98,12 +108,7 @@ Some 2D drawings have been extracted from the model however they are not always 
 |2023_02_07	|[X](https://github.com/skatun/klubben/blob/master/Extension/2Dfiles/Elevations_2023_02_07.pdf)|	[X](https://github.com/skatun/klubben/blob/master/Extension/2Dfiles/HousePlansFurniture_2023_02_07.pdf)|	[X](https://github.com/skatun/klubben/blob/master/Extension/2Dfiles/HousePlans_2023_02_07.pdf)|	[X](https://github.com/skatun/klubben/blob/master/Extension/2Dfiles/Windows_2023_02_07.pdf)|
 |2023_02_01	|[X](https://github.com/skatun/klubben/blob/master/Extension/2Dfiles/Elevations_2023_02_01.pdf)|	[X](https://github.com/skatun/klubben/blob/master/Extension/2Dfiles/HousePlansFurniture_2023_02_01.pdf)|	|	|
 
-# Sketches 
-Here are some screenshots from 3d model above, however its recommended to look at the 3D model because that is always up to date.
 
-![creo](https://github.com/skatun/klubben/blob/master/Extension/Sketches/layout.png)
-![creo](https://github.com/skatun/klubben/blob/master/Extension/Sketches/layout2.png)
-![creo](https://github.com/skatun/klubben/blob/master/Extension/Sketches/layout3.png)
 
 # First thoughs on how this can be achieved, not final though
 
