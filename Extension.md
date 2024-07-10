@@ -39,6 +39,15 @@ So currently we only have two bedrooms, so we are missing:
 |Section|[A](https://github.com/skatun/klubben/blob/master/Extension/Approval/RevA/A30%20Snitt.pdf)|[B](https://github.com/skatun/klubben/blob/master/Extension/Approval/RevB/Snitt.pdf)|
 |Fasade|[A](https://github.com/skatun/klubben/blob/master/Extension/Approval/RevA/A40%20Fasader.pdf)|[B](https://github.com/skatun/klubben/blob/master/Extension/Approval/RevB/Fasader.pdf)|
 
+# Grey water permit
+| Document Description                                                   |
+|------------------------------------------------------------------------|
+| [Ansvarsrett Kim Skåtun.pdf](https://github.com/skatun/klubben/blob/master/Extension/Approval/Avlop/Ansvarsrett%20Kim%20Sk%C3%A5tun.pdf) |
+| [Bekreftelse fra Strandvik vassverk.pdf](https://github.com/skatun/klubben/blob/master/Extension/Approval/Avlop/Bekreftelse%20fra%20Strandvik%20vassverk.pdf) |
+| [Kim Skåtun - Utslipp.pdf](https://github.com/skatun/klubben/blob/master/Extension/Approval/Avlop/Kim%20Sk%C3%A5tun%20-%20Utslipp.pdf) |
+| [Kvittering - innsendt forhåndsuttale Kim Skåtun.pdf](https://github.com/skatun/klubben/blob/master/Extension/Approval/Avlop/Kvittering%20-%20innsendt%20forh%C3%A5ndsuttale%20Kim%20Sk%C3%A5tun.pdf) |
+
+
 # Building steps
 We will do the extension in 3 building steps, this way we can do a lot of work ourselves as well as saving up some money between each step. The [first step](https://github.com/skatun/klubben/blob/master/Extension/BuildingSteps/Norway%20reconstruction_2024%2001%2024_roof%20(current%20and%20first%20building%20step).pdf) shown below will be to do a rooflift, this way we will get an extra bedroom and finally the kids can get their own bedroom. Also we will get a walk in closet and we can finally get rid of the boxes with clothing that does not fit in our 2m wide wardrobe for 4 people for all four season.
 ![First step](https://github.com/skatun/klubben/blob/master/Extension/BuildingSteps/firstBuildingStep.png)
