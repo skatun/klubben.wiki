@@ -121,6 +121,8 @@ Some 2D drawings have been extracted from the model however they are not always 
 |2023_02_07	|[X](https://github.com/skatun/klubben/blob/master/Extension/2Dfiles/Elevations_2023_02_07.pdf)|	[X](https://github.com/skatun/klubben/blob/master/Extension/2Dfiles/HousePlansFurniture_2023_02_07.pdf)|	[X](https://github.com/skatun/klubben/blob/master/Extension/2Dfiles/HousePlans_2023_02_07.pdf)|	[X](https://github.com/skatun/klubben/blob/master/Extension/2Dfiles/Windows_2023_02_07.pdf)|
 |2023_02_01	|[X](https://github.com/skatun/klubben/blob/master/Extension/2Dfiles/Elevations_2023_02_01.pdf)|	[X](https://github.com/skatun/klubben/blob/master/Extension/2Dfiles/HousePlansFurniture_2023_02_01.pdf)|	|	|
 
+# Room by room drawings
+Here is a table containing pdf of different parts of the house, they are also linked in the different room pages, but here is the overview
 
 
 # First thoughs on how this can be achieved, not final though
@@ -137,8 +139,9 @@ https://photos.app.goo.gl/RoD2Hc9Tsr947CJd8
 
 
 ## Inspiration
-
+!Vancouver convention centre
 ![Mystic](https://github.com/skatun/klubben/blob/master/Extension/Inspiration/Mystic.jpg)
+
 
 ## Technical
 We will have this roof, can be combined with gras or similiar steel roof or slate.
