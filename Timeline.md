@@ -1,3 +1,23 @@
+# Rooflift
+August 26th - September 2nd
+--------------------------------------------------------------
+| Week 1: Remove cabinets, take measurements, order material, remove kiste, fetch scaffolding |
+--------------------------------------------------------------
+September 2nd - September 9th
+--------------------------------------------------------------
+| Week 2: Finish deck, clean out everything upstairs, set up scaffolding |
+--------------------------------------------------------------
+September 9th - September 16th
+--------------------------------------------------------------
+| Week 3: Remove insulation, remove internal wall, remove ventilation, remove cladding |
+--------------------------------------------------------------
+September 16th
+--------------------------------------------------------------
+| Week 4: Clean garage, get material sorted, remove window, remove wall, remove roof |
+| **Project Completion: Final inspection and sign-off** |
+--------------------------------------------------------------
+
+
 # Plan for 2024
 | Month    | Inside                                    | Outside                                      |
 |----------|-------------------------------------------|----------------------------------------------|
