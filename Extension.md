@@ -87,6 +87,7 @@ So we have made quite some iterations of 3D models of the extension,they can all
 
 | Date | Comment |
 |------|---------|
+|[2024_09_12](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/Norway reconstruction_2024_09_12.3ds)||
 |[2023_04_05](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2023_04_05.3ds)||
 |[2023_03_31](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2023_03_31.3ds)||
 |[2023_03_29](https://3dviewer.net/#model=https://github.com/skatun/klubben/blob/master/Extension/3Dfiles/NorwayReconstruction_2023_03_29.3ds)||
