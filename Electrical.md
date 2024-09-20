@@ -46,6 +46,31 @@ Mains 35mm and 50mm
 
 5 20mm hull og 5 16mm hull
 
+# Master Bedroom
+* Tilførsel (20mm)
+* Stikk(sammen med Big bedroom)(16mm
+* Data(20mm)
+* USB(?)(20mm)
+* Echo(20mm)
+* Speaker 1(20mm)
+* Speaker 2(20mm)
+* Utelys
+*24 volt
+
+internal
+* lys whiskryroom
+* gardiner
+* bryterpanel*2
+* garderobelys
+* utelys
+* varmekabel + sensor
+* stikkkontaketer
+* taklys
+
+
+
+
+
 # Small Bedroom
 * Tilførsel (20mm)
 * Stikk(sammen med Big bedroom)(16mm
