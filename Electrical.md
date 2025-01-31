@@ -81,27 +81,32 @@ Power etc
 Mains 35mm and 50mm
 
 # Wires going west 2nd floor
+
+6*20mm 1* 16mm  ut 2*16mm og 1*20mm
 ## Top South
-* Zip screen
-* Outdoor light
+* Zip screen 6
+* Outdoor light 5
 
 ## Bottom South
-* Outdoor light
-* Outdoor outlet south
-* Pergola power
+* Outdoor light ok
+* Outdoor outlet south ok
+* Pergola power ok
 * Pergola internet?
 
 ## Bottom north
-* Internet dock
-* Power Dock
-* Power play house
+* Internet dock ok
+* Power Dock ok
+* Power play house ok
 
 # Wires south 2nd floor
-* 24V WIC
-* Tilførsel landing
+* 24V WIC 3
+* Tilførsel landing ok
+* Smoke detector 2
+* Data 1
+* Outlets 16mm
 
 # Wires north 2nd floor
-* Tilførsel Master Bedroom
+* Tilførsel Master Bedroom 4
  
 
 
