@@ -1,32 +1,17 @@
-# Rooflift
-## Week 1 (August 26th - August 30th):
+# 2025
+here is the plan for 2025
 
-* Remove cabinets upstairs
-* Take measurements
-* Order material
-* Remove kiste
-* Fetch scaffolding
+| **Week** | **Dates**          | **Tasks**                                      |
+|---------|------------------|----------------------------------------------|
+| 1       | Feb 5 - Feb 11  | Legge varmekabler, Bestemme elektrisk, Lage tidsplan |
+| 2       | Feb 12 - Feb 18 | Legge gulv på plattform, Trekke ledninger ut, Isolere, Bestille skyvedørkassetter |
+| 3       | Feb 19 - Feb 25 | Kryss lekte, Sette opp lettvegg              |
+| 4       | Feb 26 - Mar 3  | Trekke elektrisk, Gipse vegger               |
+| 5       | Mar 4 - Mar 10  | Legge undergulv, Gipse delevegg              |
+| 6       | Mar 11 - Mar 17 | Fjerne lister, Frese bar, Frese balkongdør, Bestemme eventuelt nye fliser til dusj |
 
-## Week 2 (September 2nd - September 6th):
 
-* Finish deck
-* Clean out everything upstairs
-* Set up scaffolding
 
-## Week 3 (September 9th - September 13th):
-
-* Remove insulation
-* Remove internal wall
-* Remove ventilation
-* Remove cladding
-
-## Week 4 (September 16th):
-
-* Clean garage
-* Get material sorted
-* Remove window
-* Remove wall
-* Remove roof
 
 
 
@@ -36,8 +21,8 @@
 | January  | Dishwasher and dining table               |                                              |
 | February | Installing dimmers, working on permit      |                                              |
 | March    |                                           | Installing street lights, firewood            |
-| April    | Sparkling sheetrock upstairs              | Installing stairs                             |
-| May      | Paint upstairs, floor upstairs            | Build deck, install solar panels             |
+| April    | Sparkling sheetrock upstairs  in guest bedroom  | Installing garden stairs                             |
+| May      | Paint upstairs, floor upstairs            | Build bicecycle garage deck, install solar panels             |
 | June     | Glass railing                             | Fix floating dock, mooring buoy              |
 | July     | Floor upstairs                            | Install bathing ladder, dock skirt           |
 | August   | Install stairs                            | Prepare rooflift                             |
@@ -46,8 +31,45 @@
 | November | Electrical masterbedroom                  | Outdoor lights                               |
 | December | Sheetrock masterbedroom                   |                                              |
 
-We are on schedule so far, more or less, like a week behind.
-# 2024
+## Detail plan for rooflift
+
+
+### Week 1 (August 26th - August 30th):
+
+* Remove cabinets upstairs
+* Take measurements
+* Order material
+* Remove kiste
+* Fetch scaffolding
+
+### Week 2 (September 2nd - September 6th):
+
+* Finish deck
+* Clean out everything upstairs
+* Set up scaffolding
+
+### Week 3 (September 9th - September 13th):
+
+* Remove insulation
+* Remove internal wall
+* Remove ventilation
+* Remove cladding
+
+### Week 4 (September 16th):
+
+* Clean garage
+* Get material sorted
+* Remove window
+* Remove wall
+* Remove roof
+
+
+Well we ended up not making the timeline as we hoped for, however we are quite satisfied with all the stuff we did managed to get done in 2024, for details see the blog below. 
+
+
+
+
+## 2024 month by month
 The year started of with guest from Germany, they brought us 40m with special led strip, aluminium profile ultra slim with smokey cover and corresponding cable, we will install this at the same time as we bring the scarfoulding back. Vladimir is carpenter, and he helped us doing all the stairs measurments and planning. They also brought in some wall brackets for PE tube for the water pipe. In january we spent the time getting some smart home switches up running, we cleaned up upstairs(or rather shuffled stuff around), started sparkling the guest buedroom, finished the enova enrgy grading(link), organized the bill for Enova(link) and got offer for the roof lift(link).
 
 In february we got the new sofa in, fianlly after a year we have a sofa aagian, however the kids love to use it as a trampoline to Yulia's big frustration.. We tried spraying it with anti cat smell, however it seems like that spray more like the opposite. However the cat seems to not pay any interest in the sofa any more which is a good thing. At least when we see her.
@@ -135,7 +157,9 @@ December we spent the time finishing the whiskey room, and getting the floor in 
 
 
 # 2022
+
 # 2021
+
 # 2020
 Our firstborn were due in april, and hence I needed to leave for Germany by beginning of March. Before Arianna was born we wanted to have a proper bathroom in place. So we got help from our friend Darek to tile the bathroom and the hallway. Before he could do so we needed to remove some walls.
 # 2019
