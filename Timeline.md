@@ -1,6 +1,17 @@
 # 2025
 here is the plan for 2025
 
+# **Ceiling & Wall Finishing Schedule**  
+
+| Day  | Date         | Task                                      |
+|------|------------|------------------------------------------|
+| 1    | March 23rd | Tape drywall joints                     |
+| 2    | March 24th | Apply rough filler (first layer of spackle) |
+| 3    | March 25th | Paint                                    |
+| 4    | March 26th | Apply fine filler & final coat of paint  |
+
+
+
 | **Week** | **Dates**          | **Tasks**                                      |
 |---------|------------------|----------------------------------------------|
 | 1       | Feb 5 - Feb 11  | Legge varmekabler, Bestemme elektrisk, Lage tidsplan |
