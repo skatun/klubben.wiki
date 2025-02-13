@@ -224,3 +224,7 @@ internal
 * Roller curtains
 * Old heating cables zone A
 * Old heating cables zone B
+
+
+# heating Cable
+whiskey room: 252ohm og 163 ohm, total 99ohm
