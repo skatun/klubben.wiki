@@ -6,14 +6,9 @@ We do have [kids play house](https://www.jollyroom.no/fritid-hobby/utelek/sklier
 
 ![landscaping](https://github.com/skatun/klubben/blob/master/Pics/landscape.png)
 
+For a more detailed plan on where we want to refurbich the support walls please refer to this PDF
+
+
+
 https://norgeskart.no/#!?project=norgeskart&layers=1002&zoom=17&lat=6707704.24&lon=-21057.58&markerLat=6707681.569188095&markerLon=-21032.934249711805&p=searchOptionsPanel&showSelection=true&sok=sk%C3%A5taklubben%2086
 
-## Parts to get
-https://www.ahlsell.no/33/va-og-mark/trykkror/trykkror-pe-i-kveil/2392783/ 21.67 25mm
-https://www.ahlsell.no/33/va-og-mark/trykkror/trykkror-pe-i-kveil/2392788/ 32.97 32mm
-2397616	32 mm 30,85 NOK/M
-2392712 32 mm 300 22,37 NOK/M
-2392711 32 mm  300 18,84 NOK/M
-2392807 32 mm 100	26,61 NOK/M
-2392709	25 mm 300	M		12,48 NOK/M
-2392806 25 mm 100	M	 100	19,08 NOK/M
