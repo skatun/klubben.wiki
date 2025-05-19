@@ -54,7 +54,7 @@ open voltage 37.32
 mx power 31.45V
 [Energyplan](https://github.com/skatun/klubben/blob/master/Electrical/net%20scheme.pdf)
 
-For inverter [see](https://www.nettbutikk.solcellespesialisten.no/media/multicase/documents/g-mid-15ktl3-xl-no.pdf)
+For inverter mid-15ktl3-xl [see](https://www.nettbutikk.solcellespesialisten.no/media/multicase/documents/g-mid-15ktl3-xl-no.pdf)
 Start Voltage 250V
 Nominal Voltage 360V
 MPP voltage tracker 200-850V
