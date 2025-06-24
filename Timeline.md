@@ -223,6 +223,14 @@ here is the plan for 2025
 Well we ended up not making the timeline as we hoped for, however we are quite satisfied with all the stuff we did managed to get done in 2024, for details see the blog below. 
 
 
+## 2025 month by month
+May we installed solar panels on the garage
+March we applied filler , sanded master bedroom and repainted some cracks in living room
+February we rebuild the ventilation for master bedroom
+We did the electrical wiring of the master bedroom
+we put down the underflooring in master bedroom
+January we did the floor in the whiskey room
+
 
 
 ## 2024 month by month
@@ -249,7 +257,16 @@ We also started to build the new deck that will double up as a bike garage aswel
 
 
 We also cut back a lot on the bushes so that the whole entrance area looks better and should also make it easier to move the bushes in future.
-   
+
+December we made doors below stairs
+December we got the windows for master bedroom
+Novemver we did the insulation of master bedroom
+october we installed the stairs
+Semptember the roof lift
+auguist prep work for roof lift
+juni solar panel house
+
+
 # 2023
 As usual we started of the year by putting in windows. The bay window was the first one, here Leif Otto crane it in place for us, Olav Dalland helped with the strutural bit and Thorgeir Skutlaberg did the insulation and the cladding. We then moved on to the triangualr windows on the south wall, here we used Sigurd Gjuvsland scarfolding. 
 
