@@ -2,6 +2,36 @@
 https://www.hager.no/e-katalog/energidistribusjon/fordelingssystemer/fordelings-og-maalerskap/univers-golvskap-fp-dybde-205-mm-ip44-kl-ii/fp23sn2/25824.htm
  800x205*1950mm er instalsjonsmål...
 
+| Device / Location                          | Fuse | Fuse Size |
+|--------------------------------------------|------|-----------|
+| ✅ Solar inverter                          | 0    | 50A       |
+| ✅ Car charger                             | 1    | 25A       |
+| ✅ Tilførsel (Big Bedroom)                 | 2    | 16A       |
+| ✅ Tilførsel (Sov nord)                    | 3    | 16A       |
+| ✅ Tilførsel (Whiskey room / Master BR)    | 4    | 16A       |
+| ✅ Stikk soverom nede                      | 5    | 16A       |
+| ✅ Tilførsel (Bathroom)                    | 6    | 16A       |
+| ✅ Tilførsel (Hallway)                     | 7    | 16A       |
+| ✅ Backup heating cables bathroom          | 8    | 16A       |
+| ✅ Varmtvannsbereder (main)                | 9    | 16A       |
+| ✅ Tørketrommel                            | 10   | 16A       |
+| ✅ Tilførsel (Washing room)                | 11   | 16A       |
+| ✅ Stikk gang                              | 12   | 16A       |
+| ✅ Tilførsel (Dishwasher / Guest BR)       | 13   | 16A       |
+| ✅ Utelys                                  | 14   | 16A       |
+| ✅ Stikk kott                              | 15   | 16A       |
+| ✅ Garage                                  | 16   | 16A       |
+| ❓ East outdoor socket                      | 17   | 16A       |
+| ❓ West outdoor socket                      | 18   | 16A       |
+| ✅ Lys kott                                | 19   | 16A       |
+| ❓ Outdoor wall lamps                        | 20   | 16A       |
+| ✅ Stikk stue                              | 21   | 16A       |
+| ✅ 24V                                     | 22   | 16A       |
+| ✅ Not in use                              | 23   | —         |
+| ✅ Old heating cable                        | 24   | 16A       |
+| ✅ Combi oven                              | 25   | 16A       |
+| ✅ Damp oven                               | 26   | 16A       |
+| ✅ Oven top                                | 27   | 25A       |
 
 # Labeling
 
