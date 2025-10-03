@@ -34,36 +34,65 @@ https://www.hager.no/e-katalog/energidistribusjon/fordelingssystemer/fordelings-
 | ✅ Oven top                                | 27   | 25A       |
 
 # Media etc overview
-| Device / Location                          | Fuse Size | Pipe Size | Description             |
-|--------------------------------------------|-----------|-----------|-------------------------|
-| Internet in                                |           | 20mm      | Wires going east        |
-| Wifi                                       |           | 20mm      | Wires going east        |
-| Camera                                     |           | 20mm      | Wires going east        |
-| Wifi antenna                               |           | 20mm      | Wires going west        |
-| Doorbell                                   |           | 20mm      | Wires going west        |
-| Camera                                     |           | 20mm      | Wires going west        |
-| Echo                                       |           | 20mm      | Wires washing room      |
-| Speaker 1 bathroom                          |           | 20mm      | Wires washing room      |
-| Speaker 2 bathroom                          |           | 20mm      | Wires washing room      |
-| Data                                       |           | 20mm      | Small Bedroom           |
-| USB(sammen with big bedroom)               |           | 20mm      | Small Bedroom           |
-| Echo                                       |           | 20mm      | Small Bedroom           |
-| Speaker 1                                  |           | 20mm      | Small Bedroom           |
-| Speaker 2                                  |           | 20mm      | Small Bedroom           |
-| Data                                       |           | 20mm      | Big Bedroom             |
-| USB(sammen with big bedroom)               |           | 20mm      | Big Bedroom             |
-| Echo                                       |           | 20mm      | Big Bedroom             |
-| Speaker 1                                  |           | 20mm      | Big Bedroom             |
-| Speaker 2                                  |           | 20mm      | Big Bedroom             |
-| LED light inside cabinets                  |           | 16mm      | Wires Kitchen           |
-| HDMI                                       |           | 25mm      | Wire entertainment      |
-| Speaker left                               |           | 16mm      | Wire entertainment      |
-| Speaker Right                              |           | 16mm      | Wire entertainment      |
-| Speaker Central                            |           | 16mm      | Wire entertainment      |
-| Base                                       |           | 16mm      | Wire entertainment      |
-| Rear Left speaker                           |           | 16mm      | Wire entertainment      |
-| Rear Right Speaker                           |           | 16mm      | Wire entertainment      |
+| Device / Location                          | Pipe Size | Description             |
+|--------------------------------------------|-----------|-------------------------|
+| Internet in                                | 20mm      | Wires going east        |
+| Wifi                                       | 20mm      | Wires going east        |
+| Camera                                     | 20mm      | Wires going east        |
+| Wifi antenna                               | 20mm      | Wires going west        |
+| Doorbell                                   | 20mm      | Wires going west        |
+| Camera                                     | 20mm      | Wires going west        |
+| Echo                                       | 20mm      | Wires washing room      |
+| Speaker 1 bathroom                          | 20mm      | Wires washing room      |
+| Speaker 2 bathroom                          | 20mm      | Wires washing room      |
+| Data                                       | 20mm      | Small Bedroom           |
+| USB(sammen with big bedroom)               | 20mm      | Small Bedroom           |
+| Echo                                       | 20mm      | Small Bedroom           |
+| Speaker 1                                  | 20mm      | Small Bedroom           |
+| Speaker 2                                  | 20mm      | Small Bedroom           |
+| Data                                       | 20mm      | Big Bedroom             |
+| USB(sammen with big bedroom)               | 20mm      | Big Bedroom             |
+| Echo                                       | 20mm      | Big Bedroom             |
+| Speaker 1                                  | 20mm      | Big Bedroom             |
+| Speaker 2                                  | 20mm      | Big Bedroom             |
+| LED light inside cabinets                  | 16mm      | Wires Kitchen           |
+| HDMI                                       | 25mm      | Wire entertainment      |
+| Speaker left                               | 16mm      | Wire entertainment      |
+| Speaker Right                              | 16mm      | Wire entertainment      |
+| Speaker Central                            | 16mm      | Wire entertainment      |
+| Base                                       | 16mm      | Wire entertainment      |
+| Rear Left speaker                           | 16mm      | Wire entertainment      |
+| Rear Right Speaker                           | 16mm      | Wire entertainment      |
 
+
+
+# Old heating cables
+
+
+| Room / Location      | Terminal Number | Resistance |
+|---------------------|----------------|-----------|
+| Hallway             |                |           |
+| Bathroom            |                |           |
+| Room 1              |                |           |
+| Room 2              |                |           |
+| Room 3              |                |           |
+| Living Room West    |                |           |
+| Living Room East    |                |           |
+
+# New heating cables
+# Heating Cable
+
+| Room / Location        | Fuse Number | Resistance (Ω) | Total Resistance (Ω) |
+|------------------------|------------|----------------|---------------------|
+| Whiskey Room           | 4          | 252, 163       | 99                  |
+| Master Bedroom         | 4          |                |                     |
+| Big Bedroom            | 2          |                |                     |
+| Sov Nord               | 3          |                |                     |
+| Bathroom               | 6          |                |                     |
+| Hallway                | 7          |                |                     |
+| Washing Room           | 11         |                |                     |
+| Guest BR               | 13         |                |                     |
+| Livingroom             | 19         |                |                     |
 
 
 
@@ -224,5 +253,3 @@ internal
 * Old heating cables zone B
 
 
-# heating Cable
-whiskey room: 252ohm og 163 ohm, total 99ohm
