@@ -16,6 +16,8 @@ Below are all uploaded sketches.
 ### **1. Floorplan / Technical Layout**  
 `image001.png`  
 ![image001](https://raw.githubusercontent.com/skatun/klubben/master/Kitchen/Sketches/image001.png)
+![image001](https://raw.githubusercontent.com/skatun/klubben/master/Kitchen/Sketches/image001(1).png)
+![image001](https://raw.githubusercontent.com/skatun/klubben/master/Kitchen/Sketches/image001(2).png)
 
 ---
 
