@@ -1,5 +1,5 @@
 # Windows
-We have installed new windows and the ones we have ordered can be seen [here](https://github.com/skatun/klubben/tree/master/house/Window). The pdf showing the windows are [here](https://github.com/skatun/klubben/blob/master/house/Window/Norway reconstruction_2024  09 09_windows.pdf)
+We have installed new windows and the ones we have ordered can be seen [here](https://github.com/skatun/klubben/tree/master/house/Window). The pdf showing the windows are [here](https://github.com/skatun/klubben/blob/master/house/Window/Norway%20reconstruction_2024%20%2009%2009_windows.pdf)
 
 | Window Name | W x H Size | Area (m²) | Nominal Sill Height from the Floor | Status | Quantity | Location | Comment |
 |-------------|------------|-----------|---------------------------------------|--------|----------|----------|---------|
