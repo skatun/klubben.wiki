@@ -32,6 +32,10 @@ https://www.hager.no/e-katalog/energidistribusjon/fordelingssystemer/fordelings-
 | ✅ Combi oven                              | 25   | 16A       |
 | ✅ Damp oven                               | 26   | 16A       |
 | ✅ Oven top                                | 27   | 25A       |
+| ❓                               | 28   | 16A       |
+| ✅ Outdoorsocket post                      | 29   | 16A       |
+| ❓                                 | 30   | 16A       |
+
 
 # Media etc overview
 | Device / Location                          | Pipe Size | Description             |
