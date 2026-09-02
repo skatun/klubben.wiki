@@ -3,7 +3,7 @@
 This page gathers the current kitchen offers, drawings, and material comparisons for the planned kitchen project.  
 It is intended as a practical overview of pricing, layouts, and design alternatives across several suppliers, including **Huseby**, **IKEA**, **Kvik**, **Norema (Power)**, **Designa**, **Schmidt**, **Faginnredning**, and **Rotpunkt**.
 
-The goal is to compare each supplier on the most important elements of the delivery, such as:
+The purpose is to compare the suppliers across the most important parts of the kitchen delivery, including:
 
 - **Cabinet systems / skrog**
 - **Fronts and finish options**
@@ -12,8 +12,8 @@ The goal is to compare each supplier on the most important elements of the deliv
 - **Sink and tap**
 - **Lighting and accessories**
 
-The overview includes both complete kitchen offers and partial offers, where some suppliers have only priced selected elements such as cabinetry, fronts, or benchtops.  
-This makes it easier to compare both total packages and individual components across brands.
+Some suppliers have submitted **complete kitchen offers**, while others have submitted **partial offers** for selected items only, such as cabinetry, fronts, or benchtops.  
+This overview therefore makes it possible to compare both full-package pricing and individual component costs.
 
 The general kitchen layout can be viewed here:  
 [PDF layout drawing](https://github.com/skatun/klubben/raw/master/Kitchen/Norway%20reconstruction_2024%2001%2003_kitchen%20option.pdf)
@@ -67,14 +67,13 @@ Contains the full Rotpunkt offer including specifications, item breakdown, and p
 
 The table below summarizes the currently available offers.  
 Some offers cover a **complete kitchen package**, while others cover only selected parts of the delivery.  
-For that reason, blank cells or dashes indicate that the item was either not included in the quoted scope or not clearly specified in the material.
+Blank cells or dashes indicate that the item was either not included in the quoted scope or not clearly specified in the source material.
 
 | **Brand / Offer** | **Total (NOK)** | **Cabinets / Skrog** | **Fronter** | **Appliances** | **Benchplate** | **Sink** | **Lights** | **Comments** |
 |-------------------|-----------------|----------------------|--------------|----------------|----------------|----------|-------------|--------------|
 | **IKEA** | 145,947 | 74,737 | – | 65,695 | 2,985 | – | 2,530 | Lowest total package in the current comparison |
-| **Faginnredning – Silestone** | 146,131 | 65,000 | 13,500 / 20,350 | – | 35,000 | – | – | Partial offer with Silestone benchtop |
-| **Faginnredning – Dekton Sabbia** | 160,131 | 65,000 | 13,500 / 20,350 | – | 49,000 | – | – | Same base offer with Dekton upgrade |
-| **Faginnredning – Limtre eik fronter** | 69,188 | – | 69,188 | – | – | – | – | Separate offer for 20 mm solid oak 3-layer fronts |
+| **Faginnredning – Silestone + oak fronts** | 234,438 | 91,875 | 69,188 | – | 73,375 | – | – | Incl. VAT on cabinets and benchtop |
+| **Faginnredning – Dekton Sabbia + oak fronts** | 222,313 | 91,875 | 69,188 | – | 61,250 | – | – | Incl. VAT on cabinets and benchtop |
 | **Huseby** | 302,145 | 167,748 | – | 106,333 / 122,000 | 28,063 / 77,800 | 18,000 | – | Large pricing span depending on appliance and countertop choice |
 | **Kvik** | 344,298 | 111,877 | – | 116,395 | 86,996 | 23,490 | – | High benchtop and appliance cost |
 | **Schmidt** | 361,740 | 161,694 | – | 72,970 | 59,990 | – | – | Includes Dekton Danae |
@@ -85,22 +84,40 @@ For that reason, blank cells or dashes indicate that the item was either not inc
 
 ---
 
+# 🗂️ Faginnredning – Cabinet Overview
+
+Below is a structured overview of the cabinet quantities included in the Faginnredning **skrog** offer.
+
+| **Cabinet Type** | **Count** | **Details** |
+|------------------|----------:|-------------|
+| **Base cabinets / Underskap** | 7 | 3 × 80 cm, 2 × 60 cm, 1 × 40 cm, 1 × 15 cm |
+| **Corner cabinet / Hjørneskap** | 1 | 128 cm corner cabinet with carousel solution |
+| **Tall cabinets / Høyskap** | 2 | Oven cabinet + fridge/freezer cabinet |
+| **Wall cabinets / Overskap** | 3 | 3 × 60 × 40 × 80 cm |
+| **Total cabinet units** | **13** | Complete cabinet count in the skrog offer |
+
+---
+
 # 🪚 Faginnredning – Offer Notes
 
-Faginnredning currently appears in the overview with multiple alternatives because the supplier has provided pricing for different combinations and components:
+Faginnredning is shown as two directly comparable alternatives in the overview table:
 
-- A kitchen offer with **Silestone Persian White**
-- A kitchen offer with **Dekton Sabbia**
-- A separate offer for **20 mm limtre eik 3-layer fronts**
+- **Silestone version with oak fronts**
+- **Dekton Sabbia version with oak fronts**
 
-The separate front offer totals **69,188 NOK incl. MVA** and includes:
+Both alternatives include:
 
-- 20 mm limtre eik 3-layer fronts
-- White-pigmented clear lacquer adjusted to sample color
-- Packaging
-- Administration and project planning
+- **Cabinets / skrog:** 73,500 NOK ex. VAT (**91,875 NOK incl. VAT**)
+- **Oak fronts:** 69,188 NOK incl. VAT
+- **Benchplate:**  
+  - **Silestone:** 73,375 NOK incl. VAT  
+  - **Dekton Sabbia:** 61,250 NOK incl. VAT
 
-This offer is based on **pickup at factory** and does **not** include appliances, sink, tap, or lighting.
+The oak fronts are lacquered with a white-pigmented clear lacquer adjusted to sample color.  
+The separate oak front offer includes packaging and administration/prosjektering.  
+Pricing is based on **pickup at factory**.
+
+These Faginnredning totals do **not** include appliances, sink, tap, or lighting.
 
 ---
 
@@ -112,8 +129,8 @@ The table below compares the benchtop alternatives across suppliers, including m
 |-----------|----------------------|--------------------|----------------|--------------|-----------------|------------|
 | **Huseby** | Laminat | Torano Marble (BP2029) | 20 mm | Back panels, joints, hardware | 28,063 | Budget-friendly laminate option |
 | **Huseby (alt.)** | Silestone | Pearl Jasmine | 20 mm | Polished cutouts | 77,800 | Stone upgrade from Steinriket |
-| **Faginnredning** | Silestone | Persian White | 20 mm | Polished cutouts | 35,000 | Most affordable stone option in the comparison |
-| **Faginnredning (alt.)** | Dekton Sabbia | Stone-look | 20 mm | Polished cutouts | 49,000 | +14,000 NOK versus Silestone version |
+| **Faginnredning** | Silestone | Persian White | 20 mm | Polished cutouts, emballasje, administrasjon | 73,375 | Incl. VAT |
+| **Faginnredning (alt.)** | Dekton Sabbia | Stone-look | 20 mm | As quoted | 61,250 | Incl. VAT |
 | **Schmidt** | Dekton Danae | Beige stone-look | – | Install + measurement | 59,990 | Crane cost may be additional |
 | **Schmidt (alt.)** | Dekton AVA | Light marble look | – | Install + measurement | 79,990 | Premium upgrade option |
 | **Rotpunkt** | Dekton Entzo | White marble / gold veining | 20 mm | Wall panel, under-mounting, install | 89,800 | Most complete benchtop package in the comparison |
@@ -141,11 +158,11 @@ This comparison is intended as a practical material assessment based on aestheti
 Based on the current material, a few main patterns stand out:
 
 - **IKEA** remains the lowest total-price complete kitchen option in the comparison.
-- **Faginnredning** offers a flexible mid-range alternative, especially attractive for those who want separate pricing on cabinets, fronts, and benchtops.
+- **Faginnredning** becomes easier to compare when cabinets, oak fronts, and benchtop are grouped into the same line and shown incl. VAT.
+- With corrected VAT-inclusive figures, **Faginnredning totals 234,438 NOK with Silestone** and **222,313 NOK with Dekton Sabbia**.
 - **Huseby** appears as a more premium option with significant variation depending on countertop and appliance choices.
-- **Kvik** and **Schmidt** both sit in the upper price segment, with Schmidt offering stronger premium countertop combinations.
+- **Kvik** and **Schmidt** both sit in the upper price segment, with Schmidt offering strong premium countertop combinations.
 - **Rotpunkt** is currently the most complete and most expensive package, with a high-end specification across cabinetry, appliances, benchtop, sink, and lighting.
-- For standalone fronts, **Faginnredning’s limtre eik offer** is especially relevant if the goal is to upgrade appearance and material quality without replacing the full kitchen package.
 
 ---
 
@@ -157,7 +174,7 @@ The lowest total cost among the complete kitchen offers currently included.
 
 ### **Best flexible mid-range alternative**
 **Faginnredning**  
-A strong option for comparing modular pricing across fronts, cabinets, and benchtop materials.
+A strong option if the goal is to combine a separate cabinet offer, custom oak fronts, and a selected benchtop into one comparable total.
 
 ### **Best premium countertop balance**
 **Dekton Sabbia**  
@@ -167,19 +184,16 @@ The strongest balance between appearance, durability, and price in the benchtop 
 **Rotpunkt**  
 The most fully specified offer, but also the highest total cost.
 
-### **Most interesting custom-front upgrade**
-**Faginnredning – Limtre eik fronter**  
-A relevant standalone option for upgrading the visual quality of the kitchen with solid oak fronts.
+### **Most interesting custom-front option**
+**Faginnredning – Oak fronts**  
+A relevant upgrade path for achieving a more custom and natural material expression.
 
 ---
 
 # 💡 Recommendation
 
-If the priority is **overall price**, IKEA remains the strongest baseline.
+If the priority is **lowest overall price**, IKEA remains the strongest baseline.
 
-If the priority is **material quality and flexibility**, Faginnredning appears especially interesting because it allows direct comparison between:
-- standard kitchen elements,
-- upgraded benchtop materials,
-- and a separate custom front solution in solid oak.
+If the priority is **custom oak fronts with a more tailored look**, Faginnredning stands out more clearly when all major elements are grouped together into one comparable total.
 
 If the priority is **a complete premium package with fewer compromises**, Rotpunkt and Schmidt remain the strongest premium candidates, with Rotpunkt being the most comprehensive offer overall.
