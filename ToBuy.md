@@ -1,3 +1,18 @@
+Kjøkken
+Gjesterom 
+Master bedroom 
+Skap under trapp
+Wic
+Lekehus
+Naust
+Kai
+Flytebrygge 
+Male trapp
+Lys trapp
+Whiskey rom
+
+
+
 # Roof lift
 
 
